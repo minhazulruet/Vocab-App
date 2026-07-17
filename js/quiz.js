@@ -93,6 +93,7 @@
         group: target.group,
         word: target.word,
         meaning: target.meaning,
+        example: target.example || "",
         numCorrect,
         options,
       });
@@ -321,6 +322,13 @@
               : `<div class="rmean">Answer word: <b>${A.esc(
                   d.q.word
                 )}</b></div>`
+          }
+          ${
+            d.q.example
+              ? `<div class="rmean" style="font-style:italic;opacity:0.9">Example: ${A.esc(
+                  d.q.example
+                )}</div>`
+              : ""
           }
           <div class="review-line"><span class="k">Your pick</span><span class="review-tags">${yourTags.join(
             ""

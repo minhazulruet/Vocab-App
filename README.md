@@ -2,7 +2,7 @@
 
 A fast, fully **offline** GRE vocabulary trainer with a light glassmorphic UI, built on the GregMat word groups. No build step, no server, no dependencies — just open `index.html` in a browser.
 
-**916 words · 30 groups · 853 with synonyms**
+**916 words · 30 groups · 853 with synonyms · 916 with examples**
 
 ## Features
 
@@ -52,7 +52,7 @@ pip install openpyxl
 python build_data.py
 ```
 
-This reads `Resources/GregMat_900_Wordlist_Combined.xlsx` (the clean, structured source) and rewrites `js/data.js`.
+This reads `Resources/GregMat_900_Wordlist_Combined.xlsx` and merges example sentences from `Resources/examples_all.json` (or any `Resources/examples_*.json`), then rewrites `js/data.js`.
 
 ## Credits
 

@@ -46,6 +46,11 @@
             .map((s) => `<span>${A.esc(s)}</span>`)
             .join("")}</div>`
         : `<div class="flash-syn"><span class="lbl">Synonyms</span><span>&mdash; none listed &mdash;</span></div>`;
+      const exampleBlock = c.example
+        ? `<div class="flash-example"><span class="lbl">Example</span><p>${A.esc(
+            c.example
+          )}</p></div>`
+        : "";
 
       if (opts.front === "word") {
         return `
@@ -59,6 +64,7 @@
             <span class="flash-tag">Group ${c.group} &middot; ${A.esc(c.word)}</span>
             <span class="flash-side">Meaning</span>
             <div class="flash-meaning">${A.esc(c.meaning)}</div>
+            ${exampleBlock}
             ${synChips}
           </div>`;
       }
@@ -74,6 +80,7 @@
           <span class="flash-tag">Group ${c.group}</span>
           <span class="flash-side">Word</span>
           <div class="flash-word">${A.esc(cards[idx].word)}</div>
+          ${exampleBlock}
           ${synChips}
         </div>`;
     }

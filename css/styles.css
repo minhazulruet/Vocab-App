@@ -223,7 +223,7 @@ select option { background: #ffffff; color: var(--text); }
 .counter { font-variant-numeric: tabular-nums; color: var(--text-dim); font-size: 14px; font-weight: 600; }
 
 .flash-stage { perspective: 1600px; margin: 10px auto 24px; max-width: 720px; }
-.flashcard { position: relative; width: 100%; min-height: 340px; cursor: pointer; transform-style: preserve-3d; transition: transform 0.6s var(--ease); }
+.flashcard { position: relative; width: 100%; min-height: 420px; cursor: pointer; transform-style: preserve-3d; transition: transform 0.6s var(--ease); }
 .flashcard.flipped { transform: rotateY(180deg); }
 .flash-face {
   position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
@@ -237,7 +237,10 @@ select option { background: #ffffff; color: var(--text); }
 .flash-word { font-family: "Fraunces", serif; font-weight: 600; font-size: clamp(34px, 6vw, 56px); line-height: 1.1; }
 .flash-hint { color: var(--text-faint); font-size: 13px; margin-top: 18px; }
 .flash-meaning { font-size: clamp(19px, 2.6vw, 23px); line-height: 1.5; max-width: 560px; color: var(--text); }
-.flash-syn { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 580px; }
+.flash-example { margin-top: 18px; max-width: 560px; padding: 14px 18px; border-radius: 16px; background: rgba(91, 116, 255, 0.08); border: 1px solid rgba(91, 116, 255, 0.18); text-align: left; }
+.flash-example .lbl { display: block; color: var(--accent); font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; font-weight: 600; }
+.flash-example p { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--text-dim); font-style: italic; }
+.flash-syn { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 580px; }
 .flash-syn span { background: var(--glass-strong); border: 1px solid var(--glass-border); padding: 6px 13px; border-radius: 999px; font-size: 14px; color: var(--text-dim); }
 .flash-syn .lbl { width: 100%; background: none; border: none; padding: 0; color: var(--text-faint); font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2px; }
 

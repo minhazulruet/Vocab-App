@@ -1,0 +1,5498 @@
+[
+  {
+    "i": 0,
+    "group": 1,
+    "word": "amorphous",
+    "meaning": "without a clearly defined shape or form."
+  },
+  {
+    "i": 1,
+    "group": 1,
+    "word": "cursory",
+    "meaning": "hasty and therefore not thorough or detailed."
+  },
+  {
+    "i": 2,
+    "group": 1,
+    "word": "homogeneous",
+    "meaning": "of the same kind; alike."
+  },
+  {
+    "i": 3,
+    "group": 1,
+    "word": "placate",
+    "meaning": "make (someone) less angry or hostile."
+  },
+  {
+    "i": 4,
+    "group": 1,
+    "word": "austere",
+    "meaning": "Severe or strict in manner or attitude; (of style or appearance) plain and simple, without comforts or luxuries."
+  },
+  {
+    "i": 5,
+    "group": 1,
+    "word": "daunting",
+    "meaning": "seeming difficult to deal with in prospect; intimidating."
+  },
+  {
+    "i": 6,
+    "group": 1,
+    "word": "humdrum",
+    "meaning": "lacking excitement or variety; boringly monotonous."
+  },
+  {
+    "i": 7,
+    "group": 1,
+    "word": "proclivity",
+    "meaning": "a tendency to choose or do something regularly; an inclination or predisposition towards a particular thing."
+  },
+  {
+    "i": 8,
+    "group": 1,
+    "word": "abound",
+    "meaning": "exist in large numbers or amounts."
+  },
+  {
+    "i": 9,
+    "group": 1,
+    "word": "deify",
+    "meaning": "worship or regard as a god."
+  },
+  {
+    "i": 10,
+    "group": 1,
+    "word": "insipid",
+    "meaning": "1. lacking flavour; weak or tasteless. 2. lacking vigour or interest."
+  },
+  {
+    "i": 11,
+    "group": 1,
+    "word": "puerile",
+    "meaning": "childishly silly and immature."
+  },
+  {
+    "i": 12,
+    "group": 1,
+    "word": "belie",
+    "meaning": "1. (of an appearance) fail to give a true impression of (something). 2. fail to fulfil or justify (a claim or expectation)."
+  },
+  {
+    "i": 13,
+    "group": 1,
+    "word": "didactic",
+    "meaning": "in the manner of a teacher, particularly so as to appear patronizing."
+  },
+  {
+    "i": 14,
+    "group": 1,
+    "word": "loquacious",
+    "meaning": "tending to talk a great deal; talkative."
+  },
+  {
+    "i": 15,
+    "group": 1,
+    "word": "quixotic",
+    "meaning": "extremely idealistic; unrealistic and impractical."
+  },
+  {
+    "i": 16,
+    "group": 1,
+    "word": "capricious",
+    "meaning": "given to sudden and unaccountable changes of mood or behaviour."
+  },
+  {
+    "i": 17,
+    "group": 1,
+    "word": "disseminate",
+    "meaning": "spread (something, especially information) widely."
+  },
+  {
+    "i": 18,
+    "group": 1,
+    "word": "misanthropic",
+    "meaning": "having or showing a dislike of other people; unsociable."
+  },
+  {
+    "i": 19,
+    "group": 1,
+    "word": "spendthrift",
+    "meaning": "a person who spends money in an extravagant, irresponsible way."
+  },
+  {
+    "i": 20,
+    "group": 1,
+    "word": "congenial",
+    "meaning": "1. (of a person) pleasing or liked on account of having qualities or interests that are similar to one's own. 2. (of a thing) pleasant or agreeable because suited to one's taste or inclination."
+  },
+  {
+    "i": 21,
+    "group": 1,
+    "word": "Feasible",
+    "meaning": "possible to do easily or conveniently."
+  },
+  {
+    "i": 22,
+    "group": 1,
+    "word": "negligent",
+    "meaning": "failing to take proper care over something."
+  },
+  {
+    "i": 23,
+    "group": 1,
+    "word": "taciturn",
+    "meaning": "(of a person) reserved or uncommunicative in speech; saying little."
+  },
+  {
+    "i": 24,
+    "group": 1,
+    "word": "conspicuous",
+    "meaning": "1. clearly visible. 2. attracting notice or attention."
+  },
+  {
+    "i": 25,
+    "group": 1,
+    "word": "flout",
+    "meaning": "openly disregard (a rule, law, or convention)"
+  },
+  {
+    "i": 26,
+    "group": 1,
+    "word": "obsequious",
+    "meaning": "obedient or attentive to an excessive or servile degree."
+  },
+  {
+    "i": 27,
+    "group": 1,
+    "word": "wary",
+    "meaning": "feeling or showing caution about possible dangers or problems."
+  },
+  {
+    "i": 28,
+    "group": 2,
+    "word": "adulterate",
+    "meaning": "render (something) poorer in quality by adding another substance."
+  },
+  {
+    "i": 29,
+    "group": 2,
+    "word": "avaricious",
+    "meaning": "having or showing an extreme greed for wealth or material gain."
+  },
+  {
+    "i": 30,
+    "group": 2,
+    "word": "caustic",
+    "meaning": "1. sarcastic in a scathing and bitter way. 2. able to burn or corrode organic tissue by chemical action."
+  },
+  {
+    "i": 31,
+    "group": 2,
+    "word": "demur",
+    "meaning": "raise objections or show reluctance."
+  },
+  {
+    "i": 32,
+    "group": 2,
+    "word": "advocate",
+    "meaning": "a person who publicly supports or recommends a particular cause or policy."
+  },
+  {
+    "i": 33,
+    "group": 2,
+    "word": "banal",
+    "meaning": "so lacking in originality as to be obvious and boring."
+  },
+  {
+    "i": 34,
+    "group": 2,
+    "word": "construe",
+    "meaning": "interpret (a word or action) in a particular way."
+  },
+  {
+    "i": 35,
+    "group": 2,
+    "word": "derivative",
+    "meaning": "1. something which is based on another source. 2. imitative of the work of another artist, writer, etc., and usually disapproved of for that reason."
+  },
+  {
+    "i": 36,
+    "group": 2,
+    "word": "alacrity",
+    "meaning": "brisk and cheerful readiness."
+  },
+  {
+    "i": 37,
+    "group": 2,
+    "word": "benign",
+    "meaning": "1. gentle and kind. 2. not harmful to the environment."
+  },
+  {
+    "i": 38,
+    "group": 2,
+    "word": "contrite",
+    "meaning": "feeling or expressing remorse at the recognition that one has done wrong."
+  },
+  {
+    "i": 39,
+    "group": 2,
+    "word": "diatribe",
+    "meaning": "a forceful and bitter verbal attack against someone or something."
+  },
+  {
+    "i": 40,
+    "group": 2,
+    "word": "ambivalent",
+    "meaning": "having mixed feelings or contradictory ideas about something or someone."
+  },
+  {
+    "i": 41,
+    "group": 2,
+    "word": "brazen",
+    "meaning": "bold and without shame."
+  },
+  {
+    "i": 42,
+    "group": 2,
+    "word": "convoluted",
+    "meaning": "1. (especially of an argument, story, or sentence) extremely complex and difficult to follow. 2. intricately folded, twisted, or coiled."
+  },
+  {
+    "i": 43,
+    "group": 2,
+    "word": "incredulous",
+    "meaning": "(of a person or their manner) unwilling or unable to believe something."
+  },
+  {
+    "i": 44,
+    "group": 2,
+    "word": "ameliorate",
+    "meaning": "make (something bad or unsatisfactory) better."
+  },
+  {
+    "i": 45,
+    "group": 2,
+    "word": "calumny",
+    "meaning": "the making of false and defamatory statements about someone in order to damage their reputation; slander."
+  },
+  {
+    "i": 46,
+    "group": 2,
+    "word": "craven",
+    "meaning": "contemptibly lacking in courage; cowardly."
+  },
+  {
+    "i": 47,
+    "group": 2,
+    "word": "ingenuous",
+    "meaning": "(of a person or action) innocent and unsuspecting."
+  },
+  {
+    "i": 48,
+    "group": 2,
+    "word": "amenable",
+    "meaning": "open and responsive to suggestion; easily persuaded or controlled."
+  },
+  {
+    "i": 49,
+    "group": 2,
+    "word": "candid",
+    "meaning": "truthful and straightforward; frank."
+  },
+  {
+    "i": 50,
+    "group": 2,
+    "word": "decorum",
+    "meaning": "behaviour in keeping with good taste and propriety."
+  },
+  {
+    "i": 51,
+    "group": 2,
+    "word": "audacious",
+    "meaning": "1. showing a willingness to take surprisingly bold risks. 2. showing an impudent lack of respect."
+  },
+  {
+    "i": 52,
+    "group": 2,
+    "word": "castigate",
+    "meaning": "reprimand (someone) severely."
+  },
+  {
+    "i": 53,
+    "group": 2,
+    "word": "deft",
+    "meaning": "neatly skilful and quick in one's movements."
+  },
+  {
+    "i": 54,
+    "group": 3,
+    "word": "abate",
+    "meaning": "(of something unpleasant or severe) become less intense or widespread."
+  },
+  {
+    "i": 55,
+    "group": 3,
+    "word": "ascetic",
+    "meaning": "characterized by severe self-discipline and abstention from all forms of indulgence, typically for religious reasons."
+  },
+  {
+    "i": 56,
+    "group": 3,
+    "word": "coalesce",
+    "meaning": "come together to form one mass or whole."
+  },
+  {
+    "i": 57,
+    "group": 3,
+    "word": "desultory",
+    "meaning": "lacking a plan, purpose, or enthusiasm."
+  },
+  {
+    "i": 58,
+    "group": 3,
+    "word": "abjure",
+    "meaning": "solemnly renounce (a belief, cause, or claim)."
+  },
+  {
+    "i": 59,
+    "group": 3,
+    "word": "assuage",
+    "meaning": "make (an unpleasant feeling) less intense."
+  },
+  {
+    "i": 60,
+    "group": 3,
+    "word": "cogent",
+    "meaning": "(of an argument or case) clear, logical, and convincing."
+  },
+  {
+    "i": 61,
+    "group": 3,
+    "word": "diffident",
+    "meaning": "modest or shy because of a lack of self-confidence."
+  },
+  {
+    "i": 62,
+    "group": 3,
+    "word": "anomalous",
+    "meaning": "deviating from what is standard, normal, or expected."
+  },
+  {
+    "i": 63,
+    "group": 3,
+    "word": "betray",
+    "meaning": "1. unintentionally reveal; be evidence of. 2. expose (one's country, a group, or a person) to danger by treacherously giving information to an enemy."
+  },
+  {
+    "i": 64,
+    "group": 3,
+    "word": "compelling",
+    "meaning": "evoking interest, attention, or admiration in a powerfully irresistible way."
+  },
+  {
+    "i": 65,
+    "group": 3,
+    "word": "dilatory",
+    "meaning": "1. slow to act. 2. intended to cause delay."
+  },
+  {
+    "i": 66,
+    "group": 3,
+    "word": "antipathy",
+    "meaning": "a deep-seated feeling of aversion."
+  },
+  {
+    "i": 67,
+    "group": 3,
+    "word": "bucolic",
+    "meaning": "relating to the pleasant aspects of the countryside and country life."
+  },
+  {
+    "i": 68,
+    "group": 3,
+    "word": "contend",
+    "meaning": "1. compete with others in a struggle to achieve (something). 2. assert something as a position in an argument."
+  },
+  {
+    "i": 69,
+    "group": 3,
+    "word": "equivocate",
+    "meaning": "use ambiguous language so as to conceal the truth or avoid committing oneself."
+  },
+  {
+    "i": 70,
+    "group": 3,
+    "word": "arcane",
+    "meaning": "understood by few; mysterious or secret."
+  },
+  {
+    "i": 71,
+    "group": 3,
+    "word": "burgeon",
+    "meaning": "begin to grow or increase rapidly; flourish."
+  },
+  {
+    "i": 72,
+    "group": 3,
+    "word": "copious",
+    "meaning": "abundant in supply or quantity."
+  },
+  {
+    "i": 73,
+    "group": 3,
+    "word": "prodigal",
+    "meaning": "1. spending money or using resources freely and recklessly; wastefully extravagant. 2. having or giving something on a lavish scale."
+  },
+  {
+    "i": 74,
+    "group": 3,
+    "word": "arduous",
+    "meaning": "involving or requiring strenuous effort; difficult and tiring."
+  },
+  {
+    "i": 75,
+    "group": 3,
+    "word": "cacophonous",
+    "meaning": "involving or producing a harsh, discordant mixture of sounds."
+  },
+  {
+    "i": 76,
+    "group": 3,
+    "word": "cosmopolitan",
+    "meaning": "1. including people from many different countries. 2. (of a plant or animal) found all over the world."
+  },
+  {
+    "i": 77,
+    "group": 3,
+    "word": "verbose",
+    "meaning": "using or expressed in more words than are needed."
+  },
+  {
+    "i": 78,
+    "group": 3,
+    "word": "artless",
+    "meaning": "without effort or pretentiousness; natural and simple."
+  },
+  {
+    "i": 79,
+    "group": 3,
+    "word": "chicanery",
+    "meaning": "the use of deception or subterfuge to achieve one's purpose."
+  },
+  {
+    "i": 80,
+    "group": 3,
+    "word": "deference",
+    "meaning": "polite submission and respect."
+  },
+  {
+    "i": 81,
+    "group": 4,
+    "word": "abstain",
+    "meaning": "1. restrain oneself from doing or enjoying something. 2. formally decline to vote either for or against a proposal or motion."
+  },
+  {
+    "i": 82,
+    "group": 4,
+    "word": "ephemeral",
+    "meaning": "lasting for a very short time."
+  },
+  {
+    "i": 83,
+    "group": 4,
+    "word": "mitigate",
+    "meaning": "make (something bad) less severe, serious, or painful."
+  },
+  {
+    "i": 84,
+    "group": 4,
+    "word": "profundity",
+    "meaning": "great depth of insight or knowledge."
+  },
+  {
+    "i": 85,
+    "group": 4,
+    "word": "vacillate",
+    "meaning": "waver between different opinions or actions; be indecisive."
+  },
+  {
+    "i": 86,
+    "group": 4,
+    "word": "approbation",
+    "meaning": "approval or praise."
+  },
+  {
+    "i": 87,
+    "group": 4,
+    "word": "fervid",
+    "meaning": "intensely enthusiastic or passionate, especially to an excessive degree."
+  },
+  {
+    "i": 88,
+    "group": 4,
+    "word": "obsolete",
+    "meaning": "no longer produced or used; out of date."
+  },
+  {
+    "i": 89,
+    "group": 4,
+    "word": "prophetic",
+    "meaning": "accurately predicting what will happen in the future."
+  },
+  {
+    "i": 90,
+    "group": 4,
+    "word": "cherish",
+    "meaning": "1. protect and care for (someone) lovingly. 2, keep (a hope or ambition) in one's mind."
+  },
+  {
+    "i": 91,
+    "group": 4,
+    "word": "garrulous",
+    "meaning": "excessively talkative, especially on trivial matters."
+  },
+  {
+    "i": 92,
+    "group": 4,
+    "word": "opaque",
+    "meaning": "1. not able to be seen through; not transparent. 2. (especially of language) hard or impossible to understand."
+  },
+  {
+    "i": 93,
+    "group": 4,
+    "word": "prudent",
+    "meaning": "acting with or showing care and thought for the future."
+  },
+  {
+    "i": 94,
+    "group": 4,
+    "word": "corroborate",
+    "meaning": "confirm or give support to (a statement, theory, or finding)."
+  },
+  {
+    "i": 95,
+    "group": 4,
+    "word": "incendiary",
+    "meaning": "1. tending to stir up conflict. 2. (of a device or attack) designed to cause fires."
+  },
+  {
+    "i": 96,
+    "group": 4,
+    "word": "pedantic",
+    "meaning": "excessively concerned with minor details or rules; overscrupulous."
+  },
+  {
+    "i": 97,
+    "group": 4,
+    "word": "punctilious",
+    "meaning": "showing great attention to detail or correct behaviour."
+  },
+  {
+    "i": 98,
+    "group": 4,
+    "word": "disparate",
+    "meaning": "essentially different in kind; not able to be compared."
+  },
+  {
+    "i": 99,
+    "group": 4,
+    "word": "inimical",
+    "meaning": "tending to obstruct or harm."
+  },
+  {
+    "i": 100,
+    "group": 4,
+    "word": "placid",
+    "meaning": "1. not easily upset or excited. 2. calm and peaceful, with little movement or activity."
+  },
+  {
+    "i": 101,
+    "group": 4,
+    "word": "recondite",
+    "meaning": "(of a subject or knowledge) little known; abstruse."
+  },
+  {
+    "i": 102,
+    "group": 4,
+    "word": "emulate",
+    "meaning": "match or surpass (a person or achievement), typically by imitation."
+  },
+  {
+    "i": 103,
+    "group": 4,
+    "word": "intimate",
+    "meaning": "1. closely acquainted; familiar. 2. state or make known."
+  },
+  {
+    "i": 104,
+    "group": 4,
+    "word": "polemical",
+    "meaning": "of or involving strongly critical or disputatious writing or speech."
+  },
+  {
+    "i": 105,
+    "group": 4,
+    "word": "scrupulous",
+    "meaning": "(of a person or process) careful, thorough, and extremely attentive to details."
+  },
+  {
+    "i": 106,
+    "group": 4,
+    "word": "enervate",
+    "meaning": "make (someone) feel drained of energy or vitality."
+  },
+  {
+    "i": 107,
+    "group": 4,
+    "word": "invigorate",
+    "meaning": "give strength or energy to."
+  },
+  {
+    "i": 108,
+    "group": 4,
+    "word": "precipitate",
+    "meaning": "cause (an event or situation, typically one that is undesirable) to happen suddenly, unexpectedly, or prematurely."
+  },
+  {
+    "i": 109,
+    "group": 4,
+    "word": "tranquil",
+    "meaning": "free from disturbance; calm."
+  },
+  {
+    "i": 110,
+    "group": 5,
+    "word": "aloof",
+    "meaning": "not friendly or forthcoming; cool and distant."
+  },
+  {
+    "i": 111,
+    "group": 5,
+    "word": "enigmatic",
+    "meaning": "difficult to interpret or understand; mysterious."
+  },
+  {
+    "i": 112,
+    "group": 5,
+    "word": "heterogeneous",
+    "meaning": "diverse in character or content."
+  },
+  {
+    "i": 113,
+    "group": 5,
+    "word": "lax",
+    "meaning": "1. not sufficiently strict, severe, or careful. 2. (of the limbs or muscles) relaxed."
+  },
+  {
+    "i": 114,
+    "group": 5,
+    "word": "sporadic",
+    "meaning": "occurring at irregular intervals or only in a few places; scattered or isolated."
+  },
+  {
+    "i": 115,
+    "group": 5,
+    "word": "conventional",
+    "meaning": "1. based on or in accordance with what is generally done or believed. 2. (of a bid) intended to convey a particular meaning according to an agreed convention."
+  },
+  {
+    "i": 116,
+    "group": 5,
+    "word": "estrange",
+    "meaning": "Cause (someone) to feel no longer close or affectionate to someone; alienate."
+  },
+  {
+    "i": 117,
+    "group": 5,
+    "word": "imperious",
+    "meaning": "arrogant and domineering."
+  },
+  {
+    "i": 118,
+    "group": 5,
+    "word": "panache",
+    "meaning": "flamboyant confidence of style or manner."
+  },
+  {
+    "i": 119,
+    "group": 5,
+    "word": "stigmatize",
+    "meaning": "describe or regard as worthy of disgrace or great disapproval."
+  },
+  {
+    "i": 120,
+    "group": 5,
+    "word": "debunk",
+    "meaning": "expose the falseness or hollowness of (an idea or belief)."
+  },
+  {
+    "i": 121,
+    "group": 5,
+    "word": "extravagant",
+    "meaning": "lacking restraint in spending money or using resources."
+  },
+  {
+    "i": 122,
+    "group": 5,
+    "word": "impertinent",
+    "meaning": "1. not showing proper respect; rude. 2. not pertinent to a particular matter; irrelevant."
+  },
+  {
+    "i": 123,
+    "group": 5,
+    "word": "plodding",
+    "meaning": "slow-moving and unexciting."
+  },
+  {
+    "i": 124,
+    "group": 5,
+    "word": "undermine",
+    "meaning": "1. lessen the effectiveness, power, or ability of, especially gradually or insidiously. 2. erode the base or foundation of (a rock formation)."
+  },
+  {
+    "i": 125,
+    "group": 5,
+    "word": "diminutive",
+    "meaning": "1. extremely or unusually small. 2. (of a word, name, or suffix) implying smallness, either actual or imputed to convey affection,scorn etc."
+  },
+  {
+    "i": 126,
+    "group": 5,
+    "word": "fanciful",
+    "meaning": "1. over-imaginative and unrealistic. 2. highly ornamental or imaginative in design."
+  },
+  {
+    "i": 127,
+    "group": 5,
+    "word": "irresolute",
+    "meaning": "showing or feeling hesitancy; uncertain."
+  },
+  {
+    "i": 128,
+    "group": 5,
+    "word": "prosaic",
+    "meaning": "having or using the style or diction of prose as opposed to poetry; lacking imaginativeness or originality."
+  },
+  {
+    "i": 129,
+    "group": 5,
+    "word": "utterly",
+    "meaning": "completely and without qualification; absolutely."
+  },
+  {
+    "i": 130,
+    "group": 5,
+    "word": "discernible",
+    "meaning": "able to be discerned; perceptible."
+  },
+  {
+    "i": 131,
+    "group": 5,
+    "word": "frivolous",
+    "meaning": "not having any serious purpose or value."
+  },
+  {
+    "i": 132,
+    "group": 5,
+    "word": "laudable",
+    "meaning": "(of an action, idea, or aim) deserving praise and commendation."
+  },
+  {
+    "i": 133,
+    "group": 5,
+    "word": "restive",
+    "meaning": "(of a person) unable to remain still, silent, or submissive, especially because of boredom or dissatisfaction."
+  },
+  {
+    "i": 134,
+    "group": 5,
+    "word": "weary",
+    "meaning": "feeling or showing extreme tiredness, especially as a result of excessive exertion."
+  },
+  {
+    "i": 135,
+    "group": 5,
+    "word": "zealous",
+    "meaning": "having or showing zeal."
+  },
+  {
+    "i": 136,
+    "group": 6,
+    "word": "admonish",
+    "meaning": "warn or reprimand someone firmly."
+  },
+  {
+    "i": 137,
+    "group": 6,
+    "word": "connoisseur",
+    "meaning": "an expert judge in matters of taste."
+  },
+  {
+    "i": 138,
+    "group": 6,
+    "word": "entitled",
+    "meaning": "believing oneself to be inherently deserving of privileges or special treatment."
+  },
+  {
+    "i": 139,
+    "group": 6,
+    "word": "subjective",
+    "meaning": "based on or influenced by personal feelings, tastes, or opinions."
+  },
+  {
+    "i": 140,
+    "group": 6,
+    "word": "venal",
+    "meaning": "showing or motivated by susceptibility to bribery; corrupt."
+  },
+  {
+    "i": 141,
+    "group": 6,
+    "word": "aesthetic",
+    "meaning": "concerned with beauty or the appreciation of beauty."
+  },
+  {
+    "i": 142,
+    "group": 6,
+    "word": "dissemble",
+    "meaning": "conceal or disguise one's true feelings or beliefs."
+  },
+  {
+    "i": 143,
+    "group": 6,
+    "word": "pertinacious",
+    "meaning": "holding firmly to an opinion or a course of action."
+  },
+  {
+    "i": 144,
+    "group": 6,
+    "word": "subvert",
+    "meaning": "undermine the power and authority of (an established system or institution)."
+  },
+  {
+    "i": 145,
+    "group": 6,
+    "word": "venerate",
+    "meaning": "regard with great respect; revere."
+  },
+  {
+    "i": 146,
+    "group": 6,
+    "word": "affectation",
+    "meaning": "behaviour, speech, or writing that is pretentious and designed to impress."
+  },
+  {
+    "i": 147,
+    "group": 6,
+    "word": "dogged",
+    "meaning": "having or showing tenacity and grim persistence."
+  },
+  {
+    "i": 148,
+    "group": 6,
+    "word": "presumptuous",
+    "meaning": "(of a person or their behaviour) failing to observe the limits of what is permitted or appropriate/overconfident"
+  },
+  {
+    "i": 149,
+    "group": 6,
+    "word": "timorous",
+    "meaning": "showing or suffering from nervousness or a lack of confidence."
+  },
+  {
+    "i": 150,
+    "group": 6,
+    "word": "alleviate",
+    "meaning": "make (suffering, deficiency, or a problem) less severe."
+  },
+  {
+    "i": 151,
+    "group": 6,
+    "word": "dupe",
+    "meaning": "deceive; trick."
+  },
+  {
+    "i": 152,
+    "group": 6,
+    "word": "probity",
+    "meaning": "the quality of having strong moral principles; honesty and decency."
+  },
+  {
+    "i": 153,
+    "group": 6,
+    "word": "tortuous",
+    "meaning": "1. full of twists and turns. 2. excessively lengthy and complex."
+  },
+  {
+    "i": 154,
+    "group": 6,
+    "word": "analogous",
+    "meaning": "comparable in certain respects, typically in a way which makes clearer the nature of the things compared."
+  },
+  {
+    "i": 155,
+    "group": 6,
+    "word": "empirical",
+    "meaning": "based on, concerned with, or verifiable by observation or experience rather than theory or pure logic."
+  },
+  {
+    "i": 156,
+    "group": 6,
+    "word": "proliferate",
+    "meaning": "increase rapidly in number; multiply."
+  },
+  {
+    "i": 157,
+    "group": 6,
+    "word": "tractable",
+    "meaning": "easy to control or influence."
+  },
+  {
+    "i": 158,
+    "group": 6,
+    "word": "bolster",
+    "meaning": "support or strengthen."
+  },
+  {
+    "i": 159,
+    "group": 6,
+    "word": "engender",
+    "meaning": "cause or give rise to (a feeling, situation, or condition)."
+  },
+  {
+    "i": 160,
+    "group": 6,
+    "word": "specious",
+    "meaning": "superficially plausible, but actually wrong."
+  },
+  {
+    "i": 161,
+    "group": 6,
+    "word": "transient",
+    "meaning": "lasting only for a short time; impermanent."
+  },
+  {
+    "i": 162,
+    "group": 6,
+    "word": "spurious",
+    "meaning": "not being what it purports to be; false or fake."
+  },
+  {
+    "i": 163,
+    "group": 6,
+    "word": "ubiquitous",
+    "meaning": "present, appearing, or found everywhere."
+  },
+  {
+    "i": 164,
+    "group": 7,
+    "word": "appease",
+    "meaning": "1. pacify or placate (someone) by acceding to their demands. 2. assuage or satisfy (a demand or a feeling)."
+  },
+  {
+    "i": 165,
+    "group": 7,
+    "word": "immutable",
+    "meaning": "unchanging over time or unable to be changed."
+  },
+  {
+    "i": 166,
+    "group": 7,
+    "word": "loathe",
+    "meaning": "feel intense dislike or disgust for."
+  },
+  {
+    "i": 167,
+    "group": 7,
+    "word": "reproach",
+    "meaning": "express to (someone) one's disapproval of or disappointment in their actions."
+  },
+  {
+    "i": 168,
+    "group": 7,
+    "word": "arbitrary",
+    "meaning": "1. based on random choice or personal whim, rather than any reason or system. 2. (of power or a ruling body) unrestrained and autocratic in the use of authority."
+  },
+  {
+    "i": 169,
+    "group": 7,
+    "word": "indefatigable",
+    "meaning": "(of a person or their efforts) persisting tirelessly."
+  },
+  {
+    "i": 170,
+    "group": 7,
+    "word": "malign",
+    "meaning": "1. evil in nature or effect. 2. speak about (someone) in a spitefully critical manner."
+  },
+  {
+    "i": 171,
+    "group": 7,
+    "word": "robust",
+    "meaning": "1. strong and healthy; vigorous. 2. (of wine or food) strong and rich in flavour or smell."
+  },
+  {
+    "i": 172,
+    "group": 7,
+    "word": "archaic",
+    "meaning": "very old or old-fashioned."
+  },
+  {
+    "i": 173,
+    "group": 7,
+    "word": "indolent",
+    "meaning": "1. wanting to avoid activity or exertion; lazy. 2. (of a disease or condition) causing little or no pain."
+  },
+  {
+    "i": 174,
+    "group": 7,
+    "word": "malleable",
+    "meaning": "easily influenced; pliable."
+  },
+  {
+    "i": 175,
+    "group": 7,
+    "word": "salubrious",
+    "meaning": "1. health-giving; healthy. 2. (of a place) pleasant; not run-down."
+  },
+  {
+    "i": 176,
+    "group": 7,
+    "word": "clamorous",
+    "meaning": "1. making a loud and confused noise. 2. expressing or characterized by vehement protests or demands."
+  },
+  {
+    "i": 177,
+    "group": 7,
+    "word": "insular",
+    "meaning": "ignorant of or uninterested in cultures, ideas, or peoples outside one's own experience."
+  },
+  {
+    "i": 178,
+    "group": 7,
+    "word": "neophyte",
+    "meaning": "1. a person who is new to a subject or activity. 2. a new convert to a religion."
+  },
+  {
+    "i": 179,
+    "group": 7,
+    "word": "sanction",
+    "meaning": "1. a threatened penalty for disobeying a law or rule. 2. official permission or approval for an action."
+  },
+  {
+    "i": 180,
+    "group": 7,
+    "word": "dearth",
+    "meaning": "a scarcity or lack of something."
+  },
+  {
+    "i": 181,
+    "group": 7,
+    "word": "intransigent",
+    "meaning": "unwilling or refusing to change one's views or to agree about something."
+  },
+  {
+    "i": 182,
+    "group": 7,
+    "word": "platitude",
+    "meaning": "a remark or statement, especially one with a moral content, that has been used too often to be interesting or thoughtful."
+  },
+  {
+    "i": 183,
+    "group": 7,
+    "word": "sedulous",
+    "meaning": "(of a person or action) showing dedication and diligence."
+  },
+  {
+    "i": 184,
+    "group": 7,
+    "word": "explicable",
+    "meaning": "able to be accounted for or understood."
+  },
+  {
+    "i": 185,
+    "group": 7,
+    "word": "intrepid",
+    "meaning": "fearless; adventurous (often used for rhetorical or humorous effect)."
+  },
+  {
+    "i": 186,
+    "group": 7,
+    "word": "prescient",
+    "meaning": "having or showing knowledge of events before they take place."
+  },
+  {
+    "i": 187,
+    "group": 7,
+    "word": "soporific",
+    "meaning": "tending to induce drowsiness or sleep."
+  },
+  {
+    "i": 188,
+    "group": 7,
+    "word": "hyperbole",
+    "meaning": "exaggerated statements or claims not meant to be taken literally."
+  },
+  {
+    "i": 189,
+    "group": 7,
+    "word": "irreverent",
+    "meaning": "showing a lack of respect for people or things that are generally taken seriously."
+  },
+  {
+    "i": 190,
+    "group": 7,
+    "word": "pristine",
+    "meaning": "in its original condition; unspoilt."
+  },
+  {
+    "i": 191,
+    "group": 7,
+    "word": "stern",
+    "meaning": "(of a person or their manner) serious and unrelenting, especially in the assertion of authority and exercise of discipline."
+  },
+  {
+    "i": 192,
+    "group": 8,
+    "word": "accentuate",
+    "meaning": "make more noticeable or prominent."
+  },
+  {
+    "i": 193,
+    "group": 8,
+    "word": "forestall",
+    "meaning": "prevent or obstruct (an anticipated event or action) by taking advance action."
+  },
+  {
+    "i": 194,
+    "group": 8,
+    "word": "nullify",
+    "meaning": "make legally null and void; invalidate."
+  },
+  {
+    "i": 195,
+    "group": 8,
+    "word": "pugnacious",
+    "meaning": "eager or quick to argue, quarrel, or fight."
+  },
+  {
+    "i": 196,
+    "group": 8,
+    "word": "vapid",
+    "meaning": "offering nothing that is stimulating or challenging; bland."
+  },
+  {
+    "i": 197,
+    "group": 8,
+    "word": "conjectural",
+    "meaning": "based on or involving conjecture."
+  },
+  {
+    "i": 198,
+    "group": 8,
+    "word": "gainsay",
+    "meaning": "deny or contradict (a fact or statement)."
+  },
+  {
+    "i": 199,
+    "group": 8,
+    "word": "obviate",
+    "meaning": "1. remove (a need or difficulty). 2. avoid or prevent (something undesirable)."
+  },
+  {
+    "i": 200,
+    "group": 8,
+    "word": "sagacious",
+    "meaning": "having or showing keen mental discernment and good judgement; wise or shrewd."
+  },
+  {
+    "i": 201,
+    "group": 8,
+    "word": "convivial",
+    "meaning": "friendly, lively, and enjoyable."
+  },
+  {
+    "i": 202,
+    "group": 8,
+    "word": "galvanize",
+    "meaning": "1. shock or excite (someone) into taking action. 2. coat (iron or steel) with a protective layer of zinc."
+  },
+  {
+    "i": 203,
+    "group": 8,
+    "word": "omnipresent",
+    "meaning": "widely or constantly encountered; widespread."
+  },
+  {
+    "i": 204,
+    "group": 8,
+    "word": "sanguine",
+    "meaning": "optimistic or positive, especially in an apparently bad or difficult situation."
+  },
+  {
+    "i": 205,
+    "group": 8,
+    "word": "decadent",
+    "meaning": "characterized by or reflecting a state of moral or cultural decline."
+  },
+  {
+    "i": 206,
+    "group": 8,
+    "word": "indiscriminate",
+    "meaning": "done at random or without careful judgement."
+  },
+  {
+    "i": 207,
+    "group": 8,
+    "word": "oust",
+    "meaning": "drive out or expel (someone) from a position or place."
+  },
+  {
+    "i": 208,
+    "group": 8,
+    "word": "scant",
+    "meaning": "barely sufficient or adequate."
+  },
+  {
+    "i": 209,
+    "group": 8,
+    "word": "egregious",
+    "meaning": "outstandingly bad; shocking."
+  },
+  {
+    "i": 210,
+    "group": 8,
+    "word": "innocuous",
+    "meaning": "not harmful or offensive."
+  },
+  {
+    "i": 211,
+    "group": 8,
+    "word": "palpable",
+    "meaning": "1. (of a feeling or atmosphere) so intense as to seem almost tangible. 2. able to be touched or felt."
+  },
+  {
+    "i": 212,
+    "group": 8,
+    "word": "skulduggery",
+    "meaning": "underhand, unscrupulous, or dishonest behaviour or activities."
+  },
+  {
+    "i": 213,
+    "group": 8,
+    "word": "evanescent",
+    "meaning": "soon passing out of sight, memory, or existence; quickly fading or disappearing."
+  },
+  {
+    "i": 214,
+    "group": 8,
+    "word": "momentary",
+    "meaning": "lasting for a very short time; brief."
+  },
+  {
+    "i": 215,
+    "group": 8,
+    "word": "perfidy",
+    "meaning": "the state of being deceitful and untrustworthy."
+  },
+  {
+    "i": 216,
+    "group": 8,
+    "word": "trivial",
+    "meaning": "of little value or importance."
+  },
+  {
+    "i": 217,
+    "group": 8,
+    "word": "flamboyant",
+    "meaning": "1. (of a person or their behaviour) tending to attract attention because of their exuberance, confidence, and stylishness. 2. bright, colourful, and very noticeable."
+  },
+  {
+    "i": 218,
+    "group": 8,
+    "word": "mundane",
+    "meaning": "1. lacking interest or excitement; dull. 2. of this earthly world rather than a heavenly or spiritual one."
+  },
+  {
+    "i": 219,
+    "group": 8,
+    "word": "profuse",
+    "meaning": "(especially of something offered or discharged) very plentiful; abundant."
+  },
+  {
+    "i": 220,
+    "group": 8,
+    "word": "utilitarian",
+    "meaning": "1. designed to be useful or practical rather than attractive. 2. relating to or adhering to the doctrine of utilitarianism."
+  },
+  {
+    "i": 221,
+    "group": 9,
+    "word": "boorish",
+    "meaning": "rough and bad-mannered; coarse."
+  },
+  {
+    "i": 222,
+    "group": 9,
+    "word": "edify",
+    "meaning": "instruct or improve (someone) morally or intellectually."
+  },
+  {
+    "i": 223,
+    "group": 9,
+    "word": "haphazard",
+    "meaning": "lacking any obvious principle of organization."
+  },
+  {
+    "i": 224,
+    "group": 9,
+    "word": "mordant",
+    "meaning": "especially of humour) having or showing a sharp or critical quality; biting."
+  },
+  {
+    "i": 225,
+    "group": 9,
+    "word": "turbulent",
+    "meaning": "haracterized by conflict, disorder, or confusion; not stable or calm."
+  },
+  {
+    "i": 226,
+    "group": 9,
+    "word": "brook",
+    "meaning": "a small stream."
+  },
+  {
+    "i": 227,
+    "group": 9,
+    "word": "elicit",
+    "meaning": "evoke or draw out (a reaction, answer, or fact) from someone."
+  },
+  {
+    "i": 228,
+    "group": 9,
+    "word": "hodgepodge",
+    "meaning": "a confused mixture; a hotchpotch."
+  },
+  {
+    "i": 229,
+    "group": 9,
+    "word": "outstrip",
+    "meaning": "move faster than and overtake (someone else)./exceed"
+  },
+  {
+    "i": 230,
+    "group": 9,
+    "word": "circumspect",
+    "meaning": "wary and unwilling to take risks."
+  },
+  {
+    "i": 231,
+    "group": 9,
+    "word": "erudite",
+    "meaning": "having or showing great knowledge or learning."
+  },
+  {
+    "i": 232,
+    "group": 9,
+    "word": "impede",
+    "meaning": "delay or prevent (someone or something) by obstructing them; hinder."
+  },
+  {
+    "i": 233,
+    "group": 9,
+    "word": "precarious",
+    "meaning": "not securely held or in position; dangerously likely to fall or collapse."
+  },
+  {
+    "i": 234,
+    "group": 9,
+    "word": "commensurate",
+    "meaning": "corresponding in size or degree; in proportion."
+  },
+  {
+    "i": 235,
+    "group": 9,
+    "word": "fecund",
+    "meaning": "producing or capable of producing an abundance of offspring or new growth; highly fertile."
+  },
+  {
+    "i": 236,
+    "group": 9,
+    "word": "impetuous",
+    "meaning": "acting or done quickly and without thought or care."
+  },
+  {
+    "i": 237,
+    "group": 9,
+    "word": "quirky",
+    "meaning": "having or characterized by peculiar or unexpected traits or aspects."
+  },
+  {
+    "i": 238,
+    "group": 9,
+    "word": "cordial",
+    "meaning": "1. warm and friendly. 2. strongly felt."
+  },
+  {
+    "i": 239,
+    "group": 9,
+    "word": "feeble",
+    "meaning": "1. lacking physical strength, especially as a result of age or illness. 2. lacking strength of character. 3. failing to convince or impress."
+  },
+  {
+    "i": 240,
+    "group": 9,
+    "word": "irascible",
+    "meaning": "having or showing a tendency to be easily angered."
+  },
+  {
+    "i": 241,
+    "group": 9,
+    "word": "repudiate",
+    "meaning": "1. refuse to accept; reject. 2. deny the truth or validity of."
+  },
+  {
+    "i": 242,
+    "group": 9,
+    "word": "deleterious",
+    "meaning": "causing harm or damage."
+  },
+  {
+    "i": 243,
+    "group": 9,
+    "word": "felicitous",
+    "meaning": "1. well chosen or suited to the circumstances.. 2. pleasing and fortunate."
+  },
+  {
+    "i": 244,
+    "group": 9,
+    "word": "mercenary",
+    "meaning": "1. primarily concerned with making money at the expense of ethics. 2. a professional soldier hired to serve in a foreign army."
+  },
+  {
+    "i": 245,
+    "group": 9,
+    "word": "tact",
+    "meaning": "skill and sensitivity in dealing with others or with difficult issues."
+  },
+  {
+    "i": 246,
+    "group": 9,
+    "word": "dichotomy",
+    "meaning": "a division or contrast between two things that are or are represented as being opposed or entirely different."
+  },
+  {
+    "i": 247,
+    "group": 9,
+    "word": "forbear",
+    "meaning": "politely or patiently restrain an impulse to do something; refrain."
+  },
+  {
+    "i": 248,
+    "group": 9,
+    "word": "meticulous",
+    "meaning": "showing great attention to detail; very careful and precise."
+  },
+  {
+    "i": 249,
+    "group": 9,
+    "word": "trifling",
+    "meaning": "unimportant or trivial."
+  },
+  {
+    "i": 250,
+    "group": 10,
+    "word": "acumen",
+    "meaning": "the ability to make good judgements and take quick decisions."
+  },
+  {
+    "i": 251,
+    "group": 10,
+    "word": "expedite",
+    "meaning": "make (an action or process) happen sooner or be accomplished more quickly."
+  },
+  {
+    "i": 252,
+    "group": 10,
+    "word": "myopic",
+    "meaning": "1. short-sighted. 2. lacking foresight or intellectual insight."
+  },
+  {
+    "i": 253,
+    "group": 10,
+    "word": "salutary",
+    "meaning": "(especially with reference to something unwelcome or unpleasant) producing good effects; beneficial."
+  },
+  {
+    "i": 254,
+    "group": 10,
+    "word": "antithesis",
+    "meaning": "1. a person or thing that is the direct opposite of someone or something else. 2. (in Hegelian philosophy) the negation of the thesis as the second stage in the process of dialectical reasoning."
+  },
+  {
+    "i": 255,
+    "group": 10,
+    "word": "fastidious",
+    "meaning": "very attentive to and concerned about accuracy and detail."
+  },
+  {
+    "i": 256,
+    "group": 10,
+    "word": "nonchalant",
+    "meaning": "(of a person or manner) feeling or appearing casually calm and relaxed; not displaying anxiety, interest, or enthusiasm."
+  },
+  {
+    "i": 257,
+    "group": 10,
+    "word": "sever",
+    "meaning": "1. divide by cutting or slicing, especially suddenly and forcibly. 2. put an end to (a connection or relationship); break off."
+  },
+  {
+    "i": 258,
+    "group": 10,
+    "word": "ascribe",
+    "meaning": "regard something as being due to (a cause)./assign"
+  },
+  {
+    "i": 259,
+    "group": 10,
+    "word": "feign",
+    "meaning": "pretend to be affected by (a feeling, state, or injury)."
+  },
+  {
+    "i": 260,
+    "group": 10,
+    "word": "partial",
+    "meaning": "1. existing only in part; incomplete. 2. favouring one side in a dispute above the other; biased. 3. having a liking for."
+  },
+  {
+    "i": 261,
+    "group": 10,
+    "word": "slight",
+    "meaning": "1. insult (someone) by treating or speaking of them without proper respect or attention. 2. small in degree; inconsiderable. 3. (of a person or their build) not sturdy; thin or slender."
+  },
+  {
+    "i": 262,
+    "group": 10,
+    "word": "befuddle",
+    "meaning": "Cause (someone) to become confused."
+  },
+  {
+    "i": 263,
+    "group": 10,
+    "word": "furtive",
+    "meaning": "attempting to avoid notice or attention, typically because of guilt or a belief that discovery would lead to trouble; secretive."
+  },
+  {
+    "i": 264,
+    "group": 10,
+    "word": "pensive",
+    "meaning": "engaged in, involving, or reflecting deep or serious thought."
+  },
+  {
+    "i": 265,
+    "group": 10,
+    "word": "somnolent",
+    "meaning": "sleepy; drowsy."
+  },
+  {
+    "i": 266,
+    "group": 10,
+    "word": "eschew",
+    "meaning": "deliberately avoid using; abstain from."
+  },
+  {
+    "i": 267,
+    "group": 10,
+    "word": "hamper",
+    "meaning": "1. hinder or impede the movement or progress of. 2. a basket with a carrying handle and a hinged lid, used for food, cutlery, and plates on a picnic."
+  },
+  {
+    "i": 268,
+    "group": 10,
+    "word": "portend",
+    "meaning": "be a sign of warning that (something, especially something momentous or calamitous) is likely to happen."
+  },
+  {
+    "i": 269,
+    "group": 10,
+    "word": "supersede",
+    "meaning": "take the place of (a person or thing previously in authority or use); supplant."
+  },
+  {
+    "i": 270,
+    "group": 10,
+    "word": "esoteric",
+    "meaning": "intended for or likely to be understood by only a small number of people with a specialized knowledge or interest."
+  },
+  {
+    "i": 271,
+    "group": 10,
+    "word": "indispensable",
+    "meaning": "absolutely necessary."
+  },
+  {
+    "i": 272,
+    "group": 10,
+    "word": "provincial",
+    "meaning": "1. of or concerning a province of a country or empire. 2. of or concerning the regions outside the capital city of a country, especially when regarded as unsophisticated or narrow-minded."
+  },
+  {
+    "i": 273,
+    "group": 10,
+    "word": "tout",
+    "meaning": "1. attempt to sell (something), typically by a direct or persistent approach. 2. attempt to persuade people of the merits of."
+  },
+  {
+    "i": 274,
+    "group": 10,
+    "word": "evasive",
+    "meaning": "tending to avoid commitment or self-revelation, especially by responding only indirectly."
+  },
+  {
+    "i": 275,
+    "group": 10,
+    "word": "lament",
+    "meaning": "a passionate expression of grief or sorrow."
+  },
+  {
+    "i": 276,
+    "group": 10,
+    "word": "rudimentary",
+    "meaning": "involving or limited to basic principles."
+  },
+  {
+    "i": 277,
+    "group": 10,
+    "word": "wane",
+    "meaning": "1. (of a state or feeling) decrease in vigour or extent; become weaker. 2. (of the moon) have a progressively smaller part of its visible surface illuminated, so that it appears to decrease in size."
+  },
+  {
+    "i": 278,
+    "group": 11,
+    "word": "abhor",
+    "meaning": "regard with disgust and hatred."
+  },
+  {
+    "i": 279,
+    "group": 11,
+    "word": "debilitating",
+    "meaning": "make (someone) very weak and infirm."
+  },
+  {
+    "i": 280,
+    "group": 11,
+    "word": "ostentatious",
+    "meaning": "characterized by pretentious or showy display; designed to impress."
+  },
+  {
+    "i": 281,
+    "group": 11,
+    "word": "rapacious",
+    "meaning": "aggressively greedy or grasping."
+  },
+  {
+    "i": 282,
+    "group": 11,
+    "word": "truculent",
+    "meaning": "eager or quick to argue or fight; aggressively defiant."
+  },
+  {
+    "i": 283,
+    "group": 11,
+    "word": "boisterous",
+    "meaning": "1. noisy, energetic, and cheerful. 2. (of weather or water) wild or stormy."
+  },
+  {
+    "i": 284,
+    "group": 11,
+    "word": "deliberate",
+    "meaning": "done consciously and intentionally."
+  },
+  {
+    "i": 285,
+    "group": 11,
+    "word": "panacea",
+    "meaning": "a solution or remedy for all difficulties or diseases."
+  },
+  {
+    "i": 286,
+    "group": 11,
+    "word": "relish",
+    "meaning": "1. enjoy greatly. 2. anticipate with pleasure."
+  },
+  {
+    "i": 287,
+    "group": 11,
+    "word": "chivalrous",
+    "meaning": "1. (of a man or his behaviour) courteous and gallant, especially towards women. 2. relating to the historical concept of chivalry."
+  },
+  {
+    "i": 288,
+    "group": 11,
+    "word": "droll",
+    "meaning": "curious or unusual in a way that provokes dry amusement."
+  },
+  {
+    "i": 289,
+    "group": 11,
+    "word": "perfunctory",
+    "meaning": "(of an action) carried out without real interest, feeling, or effort."
+  },
+  {
+    "i": 290,
+    "group": 11,
+    "word": "satirical",
+    "meaning": "sarcastic, critical, and mocking another's weaknesses."
+  },
+  {
+    "i": 291,
+    "group": 11,
+    "word": "churlish",
+    "meaning": "rude in a mean-spirited and surly way."
+  },
+  {
+    "i": 292,
+    "group": 11,
+    "word": "eccentric",
+    "meaning": "(of a person or their behaviour) unconventional and slightly strange."
+  },
+  {
+    "i": 293,
+    "group": 11,
+    "word": "perilous",
+    "meaning": "full of danger or risk."
+  },
+  {
+    "i": 294,
+    "group": 11,
+    "word": "sham(Noun)",
+    "meaning": "falsely present something as the truth."
+  },
+  {
+    "i": 295,
+    "group": 11,
+    "word": "clandestine",
+    "meaning": "kept secret or done secretively, especially because illicit."
+  },
+  {
+    "i": 296,
+    "group": 11,
+    "word": "fractious",
+    "meaning": "1. (typically of children) irritable and quarrelsome. 2. (of a group or organization) difficult to control; unruly."
+  },
+  {
+    "i": 297,
+    "group": 11,
+    "word": "pervasive",
+    "meaning": "(especially of an unwelcome influence or physical effect) spreading widely throughout an area or a group of people."
+  },
+  {
+    "i": 298,
+    "group": 11,
+    "word": "skirt",
+    "meaning": "1. attempt to ignore; avoid dealing with. 2. go round or past the edge of."
+  },
+  {
+    "i": 299,
+    "group": 11,
+    "word": "complacent",
+    "meaning": "showing smug or uncritical satisfaction with oneself or one's achievements."
+  },
+  {
+    "i": 300,
+    "group": 11,
+    "word": "limpid",
+    "meaning": "1. completely clear and transparent. 2. (especially of writing or music) clear and accessible or melodious."
+  },
+  {
+    "i": 301,
+    "group": 11,
+    "word": "preclude",
+    "meaning": "prevent from happening; make impossible."
+  },
+  {
+    "i": 302,
+    "group": 11,
+    "word": "sluggish",
+    "meaning": "1. slow-moving or inactive. 2. lacking energy or alertness."
+  },
+  {
+    "i": 303,
+    "group": 11,
+    "word": "cumbersome",
+    "meaning": "1. large or heavy and therefore difficult to carry or use; unwieldy. 2. slow or complicated and therefore inefficient."
+  },
+  {
+    "i": 304,
+    "group": 11,
+    "word": "obeisance",
+    "meaning": "a gesture expressing deferential respect, such as a bow or curtsy."
+  },
+  {
+    "i": 305,
+    "group": 11,
+    "word": "predilection",
+    "meaning": "a preference or special liking for something; a bias in favour of something."
+  },
+  {
+    "i": 306,
+    "group": 11,
+    "word": "spartan",
+    "meaning": "showing or characterized by austerity or a lack of comfort or luxury."
+  },
+  {
+    "i": 307,
+    "group": 12,
+    "word": "acrimonious",
+    "meaning": "(typically of speech or discussion) angry and bitter."
+  },
+  {
+    "i": 308,
+    "group": 12,
+    "word": "eclipse",
+    "meaning": "1.an obscuring of the light from one celestial body by the passage of another between it and the observer or between it and its source of illumination.. 2. a loss of significance or power in relation to another person or thing."
+  },
+  {
+    "i": 309,
+    "group": 12,
+    "word": "lucrative",
+    "meaning": "producing a great deal of profit."
+  },
+  {
+    "i": 310,
+    "group": 12,
+    "word": "renounce",
+    "meaning": "formally declare one's abandonment of (a claim, right, or possession)."
+  },
+  {
+    "i": 311,
+    "group": 12,
+    "word": "belligerent",
+    "meaning": "hostile and aggressive."
+  },
+  {
+    "i": 312,
+    "group": 12,
+    "word": "exacerbate",
+    "meaning": "make (a problem, bad situation, or negative feeling) worse."
+  },
+  {
+    "i": 313,
+    "group": 12,
+    "word": "magisterial",
+    "meaning": "having or showing great authority./domineering; dictatorial."
+  },
+  {
+    "i": 314,
+    "group": 12,
+    "word": "tempestuous",
+    "meaning": "1. characterized by strong and turbulent or conflicting emotion. 2. very stormy."
+  },
+  {
+    "i": 315,
+    "group": 12,
+    "word": "beneficent",
+    "meaning": "(of a person) generous or doing good."
+  },
+  {
+    "i": 316,
+    "group": 12,
+    "word": "exasperated",
+    "meaning": "intensely irritated and frustrated."
+  },
+  {
+    "i": 317,
+    "group": 12,
+    "word": "onerous",
+    "meaning": "(of a task or responsibility) involving a great deal of effort, trouble, or difficulty."
+  },
+  {
+    "i": 318,
+    "group": 12,
+    "word": "tenable",
+    "meaning": "1. able to be maintained or defended against attack or objection. 2. (of an office, position, scholarship, etc.) able to be held or used."
+  },
+  {
+    "i": 319,
+    "group": 12,
+    "word": "canny",
+    "meaning": "having or showing shrewdness and good judgement, especially in money or business matters."
+  },
+  {
+    "i": 320,
+    "group": 12,
+    "word": "hackneyed",
+    "meaning": "(of a phrase or idea) having been overused; unoriginal and trite."
+  },
+  {
+    "i": 321,
+    "group": 12,
+    "word": "opprobrium",
+    "meaning": "harsh criticism or censure."
+  },
+  {
+    "i": 322,
+    "group": 12,
+    "word": "transgression",
+    "meaning": "an act that goes against a law, rule, or code of conduct; an offence."
+  },
+  {
+    "i": 323,
+    "group": 12,
+    "word": "cavalier",
+    "meaning": "1. showing a lack of proper concern; offhand. 2. a dashing and attentive man, especially one acting as a lady's escort. 3. a small spaniel of a breed with a long snout."
+  },
+  {
+    "i": 324,
+    "group": 12,
+    "word": "incongruous",
+    "meaning": "not in harmony or keeping with the surroundings or other aspects of something."
+  },
+  {
+    "i": 325,
+    "group": 12,
+    "word": "parsimonious",
+    "meaning": "very unwilling to spend money or use resources."
+  },
+  {
+    "i": 326,
+    "group": 12,
+    "word": "urbane",
+    "meaning": "(of a person, especially a man) courteous and refined in manner."
+  },
+  {
+    "i": 327,
+    "group": 12,
+    "word": "distress",
+    "meaning": "Cause anxiety, sorrow, or pain to; (as a noun) extreme anxiety, sorrow, or pain."
+  },
+  {
+    "i": 328,
+    "group": 12,
+    "word": "interchangeable",
+    "meaning": "1. apparently identical; very similar. 2. (of two things) able to be interchanged."
+  },
+  {
+    "i": 329,
+    "group": 12,
+    "word": "peripheral",
+    "meaning": "1. relating to or situated on the edge or periphery of something. 2. of secondary or minor importance; marginal."
+  },
+  {
+    "i": 330,
+    "group": 12,
+    "word": "dwindling",
+    "meaning": "gradually diminishing in size, amount, or strength."
+  },
+  {
+    "i": 331,
+    "group": 12,
+    "word": "laconic",
+    "meaning": "(of a person, speech, or style of writing) using very few words."
+  },
+  {
+    "i": 332,
+    "group": 12,
+    "word": "provocative",
+    "meaning": "causing anger or another strong reaction, especially deliberately."
+  },
+  {
+    "i": 333,
+    "group": 13,
+    "word": "affinity",
+    "meaning": "a natural liking for and understanding of someone or something."
+  },
+  {
+    "i": 334,
+    "group": 13,
+    "word": "credible",
+    "meaning": "able to be believed; convincing."
+  },
+  {
+    "i": 335,
+    "group": 13,
+    "word": "futile",
+    "meaning": "incapable of producing any useful result; pointless."
+  },
+  {
+    "i": 336,
+    "group": 13,
+    "word": "overt",
+    "meaning": "done or shown openly; plainly apparent."
+  },
+  {
+    "i": 337,
+    "group": 13,
+    "word": "altruistic",
+    "meaning": "showing a disinterested and selfless concern for the well-being of others; unselfish."
+  },
+  {
+    "i": 338,
+    "group": 13,
+    "word": "diffuse",
+    "meaning": "1. spread out over a large area; not concentrated. 2. lacking clarity or conciseness."
+  },
+  {
+    "i": 339,
+    "group": 13,
+    "word": "illusory",
+    "meaning": "based on illusion; not real."
+  },
+  {
+    "i": 340,
+    "group": 13,
+    "word": "pellucid",
+    "meaning": "easily understood; lucid."
+  },
+  {
+    "i": 341,
+    "group": 13,
+    "word": "baroque",
+    "meaning": "highly ornate and extravagant in style."
+  },
+  {
+    "i": 342,
+    "group": 13,
+    "word": "documentary",
+    "meaning": "1.consisting of or based on official documents. 2. using pictures or interviews with people involved in real events to provide a factual report on a particular subject."
+  },
+  {
+    "i": 343,
+    "group": 13,
+    "word": "invidious",
+    "meaning": "1. (of an action or situation) likely to arouse or incur resentment or anger in others. 2. (of a comparison or distinction) unfairly discriminating; unjust."
+  },
+  {
+    "i": 344,
+    "group": 13,
+    "word": "perpetuate",
+    "meaning": "make (something) continue indefinitely."
+  },
+  {
+    "i": 345,
+    "group": 13,
+    "word": "compromise",
+    "meaning": "1. settle a dispute by mutual concession. 2. weaken or harm by accepting standards that are lower than is desirable."
+  },
+  {
+    "i": 346,
+    "group": 13,
+    "word": "exhaustive",
+    "meaning": "including or considering all elements or aspects; fully comprehensive."
+  },
+  {
+    "i": 347,
+    "group": 13,
+    "word": "lethargic",
+    "meaning": "affected by lethargy; sluggish and apathetic."
+  },
+  {
+    "i": 348,
+    "group": 13,
+    "word": "rational",
+    "meaning": "based on or in accordance with reason or logic."
+  },
+  {
+    "i": 349,
+    "group": 13,
+    "word": "conciliatory",
+    "meaning": "intended or likely to placate or pacify."
+  },
+  {
+    "i": 350,
+    "group": 13,
+    "word": "exhilarating",
+    "meaning": "making one feel very happy, animated, or elated; thrilling."
+  },
+  {
+    "i": 351,
+    "group": 13,
+    "word": "metaphorical",
+    "meaning": "characteristic of or relating to metaphor; figurative."
+  },
+  {
+    "i": 352,
+    "group": 13,
+    "word": "scathing",
+    "meaning": "witheringly scornful; severely critical."
+  },
+  {
+    "i": 353,
+    "group": 13,
+    "word": "countenance",
+    "meaning": "1. admit as acceptable or possible. 2. a person's face or facial expression."
+  },
+  {
+    "i": 354,
+    "group": 13,
+    "word": "extraneous",
+    "meaning": "1. irrelevant or unrelated to the subject being dealt with. 2. of external origin."
+  },
+  {
+    "i": 355,
+    "group": 13,
+    "word": "mimic",
+    "meaning": "imitate (someone or their actions or words), especially in order to entertain or ridicule."
+  },
+  {
+    "i": 356,
+    "group": 13,
+    "word": "subtle",
+    "meaning": "1. (especially of a change or distinction) so delicate or precise as to be difficult to analyse or describe. 2. making use of clever and indirect methods to achieve something."
+  },
+  {
+    "i": 357,
+    "group": 13,
+    "word": "covert",
+    "meaning": "not openly acknowledged or displayed."
+  },
+  {
+    "i": 358,
+    "group": 13,
+    "word": "fervour",
+    "meaning": "intense and passionate feeling."
+  },
+  {
+    "i": 359,
+    "group": 13,
+    "word": "obscure",
+    "meaning": "1. not discovered or known about; uncertain. 2. not clearly expressed or easily understood."
+  },
+  {
+    "i": 360,
+    "group": 13,
+    "word": "superficial",
+    "meaning": "1. existing or occurring at or on the surface. 2. appearing to be true or real only until examined more closely. 3. not thorough, deep, or complete; cursory."
+  },
+  {
+    "i": 361,
+    "group": 14,
+    "word": "acquiesce",
+    "meaning": "accept something reluctantly but without protest."
+  },
+  {
+    "i": 362,
+    "group": 14,
+    "word": "correlate",
+    "meaning": "have a mutual relationship or connection, in which one thing affects or depends on another."
+  },
+  {
+    "i": 363,
+    "group": 14,
+    "word": "fruitful",
+    "meaning": "producing good or helpful results; productive."
+  },
+  {
+    "i": 364,
+    "group": 14,
+    "word": "tantamount",
+    "meaning": "equivalent in seriousness to; virtually the same as."
+  },
+  {
+    "i": 365,
+    "group": 14,
+    "word": "adroit",
+    "meaning": "clever or skilful."
+  },
+  {
+    "i": 366,
+    "group": 14,
+    "word": "deride",
+    "meaning": "express contempt for; ridicule."
+  },
+  {
+    "i": 367,
+    "group": 14,
+    "word": "inborn",
+    "meaning": "existing from birth."
+  },
+  {
+    "i": 368,
+    "group": 14,
+    "word": "torpor",
+    "meaning": "a state of physical or mental inactivity; lethargy."
+  },
+  {
+    "i": 369,
+    "group": 14,
+    "word": "amend",
+    "meaning": "1. make minor changes to (a text, piece of legislation, etc.) in order to make it fairer or more accurate, or to reflect changing circumstances. 2. improve the texture or fertility of (soil)."
+  },
+  {
+    "i": 370,
+    "group": 14,
+    "word": "dictate",
+    "meaning": "1. state or order authoritatively. 2. say or read aloud (words to be typed, written down, or recorded on tape)."
+  },
+  {
+    "i": 371,
+    "group": 14,
+    "word": "reticent",
+    "meaning": "not revealing one's thoughts or feelings readily."
+  },
+  {
+    "i": 372,
+    "group": 14,
+    "word": "trenchant",
+    "meaning": "vigorous or incisive in expression or style."
+  },
+  {
+    "i": 373,
+    "group": 14,
+    "word": "apologist",
+    "meaning": "a person who offers an argument in defence of something controversial."
+  },
+  {
+    "i": 374,
+    "group": 14,
+    "word": "discreet",
+    "meaning": "careful and prudent in one's speech or actions, especially in order to keep something confidential or to avoid embarrassment."
+  },
+  {
+    "i": 375,
+    "group": 14,
+    "word": "stringent",
+    "meaning": "(of regulations, requirements, or conditions) strict, precise, and exacting."
+  },
+  {
+    "i": 376,
+    "group": 14,
+    "word": "umbrage",
+    "meaning": "offence or annoyance."
+  },
+  {
+    "i": 377,
+    "group": 14,
+    "word": "astringent",
+    "meaning": "1. causing the contraction of skin cells and other body tissues. 2. (of taste or smell) slightly acidic or bitter. 3. sharp or severe in manner or style."
+  },
+  {
+    "i": 378,
+    "group": 14,
+    "word": "divorced",
+    "meaning": "separate or dissociate (something) from something else, typically with an undesirable effect."
+  },
+  {
+    "i": 379,
+    "group": 14,
+    "word": "subservient",
+    "meaning": "prepared to obey others unquestioningly."
+  },
+  {
+    "i": 380,
+    "group": 14,
+    "word": "versatile",
+    "meaning": "able to adapt or be adapted to many different functions or activities."
+  },
+  {
+    "i": 381,
+    "group": 14,
+    "word": "collaborate",
+    "meaning": "produced by or involving two or more parties working together."
+  },
+  {
+    "i": 382,
+    "group": 14,
+    "word": "exacting",
+    "meaning": "making great demands on one's skill, attention, or other resources."
+  },
+  {
+    "i": 383,
+    "group": 14,
+    "word": "surreptitious",
+    "meaning": "kept secret, especially because it would not be approved of."
+  },
+  {
+    "i": 384,
+    "group": 14,
+    "word": "wayward",
+    "meaning": "difficult to control or predict because of wilful or perverse behaviour."
+  },
+  {
+    "i": 385,
+    "group": 14,
+    "word": "competent",
+    "meaning": "having the necessary ability, knowledge, or skill to do something successfully."
+  },
+  {
+    "i": 386,
+    "group": 14,
+    "word": "flummoxed",
+    "meaning": "bewildered or perplexed."
+  },
+  {
+    "i": 387,
+    "group": 14,
+    "word": "tantalizing",
+    "meaning": "tormenting or teasing with the sight or promise of something unobtainable."
+  },
+  {
+    "i": 388,
+    "group": 15,
+    "word": "alienate",
+    "meaning": "make (someone) feel isolated or estranged."
+  },
+  {
+    "i": 389,
+    "group": 15,
+    "word": "divergent",
+    "meaning": "tending to be different or develop in different directions."
+  },
+  {
+    "i": 390,
+    "group": 15,
+    "word": "heed",
+    "meaning": "pay attention to; take notice of."
+  },
+  {
+    "i": 391,
+    "group": 15,
+    "word": "sophisticated",
+    "meaning": "1.having, revealing, or involving a great deal of worldly experience and knowledge of fashion and culture. 2. (of a machine, system, or technique) developed to a high degree of complexity."
+  },
+  {
+    "i": 392,
+    "group": 15,
+    "word": "apathy",
+    "meaning": "lack of interest, enthusiasm, or concern."
+  },
+  {
+    "i": 393,
+    "group": 15,
+    "word": "elate",
+    "meaning": "Make (someone) ecstatically happy."
+  },
+  {
+    "i": 394,
+    "group": 15,
+    "word": "judicious",
+    "meaning": "having, showing, or done with good judgement or sense."
+  },
+  {
+    "i": 395,
+    "group": 15,
+    "word": "strife",
+    "meaning": "angry or bitter disagreement over fundamental issues; conflict."
+  },
+  {
+    "i": 396,
+    "group": 15,
+    "word": "apropos",
+    "meaning": "1. with reference to; concerning. 2. very appropriate to a particular situation."
+  },
+  {
+    "i": 397,
+    "group": 15,
+    "word": "enchant",
+    "meaning": "1. fill (someone) with great delight; charm. 2. put (someone or something) under a spell; bewitch."
+  },
+  {
+    "i": 398,
+    "group": 15,
+    "word": "lucid",
+    "meaning": "expressed clearly; easy to understand."
+  },
+  {
+    "i": 399,
+    "group": 15,
+    "word": "unscrupulous",
+    "meaning": "having or showing no moral principles; not honest or fair."
+  },
+  {
+    "i": 400,
+    "group": 15,
+    "word": "apt",
+    "meaning": "1.appropriate or suitable in the circumstances. 2. having a tendency to do something. 3. quick to learn."
+  },
+  {
+    "i": 401,
+    "group": 15,
+    "word": "entrenched",
+    "meaning": "(of an attitude, habit, or belief) firmly established and difficult or unlikely to change; ingrained."
+  },
+  {
+    "i": 402,
+    "group": 15,
+    "word": "pertinent",
+    "meaning": "relevant or applicable to a particular matter; apposite."
+  },
+  {
+    "i": 403,
+    "group": 15,
+    "word": "veracity",
+    "meaning": "conformity to facts; accuracy./habitual truthfulness."
+  },
+  {
+    "i": 404,
+    "group": 15,
+    "word": "cloak",
+    "meaning": "1. a sleeveless outdoor overgarment that hangs loosely from the shoulders. 2. something serving to hide or disguise something."
+  },
+  {
+    "i": 405,
+    "group": 15,
+    "word": "exotic",
+    "meaning": "1. originating in or characteristic of a distant foreign country. 2. attractive or striking because colourful or out of the ordinary."
+  },
+  {
+    "i": 406,
+    "group": 15,
+    "word": "propriety",
+    "meaning": "1. conformity to conventionally accepted standards of behaviour or morals. 2. the condition of being right, appropriate, or fitting."
+  },
+  {
+    "i": 407,
+    "group": 15,
+    "word": "virulent",
+    "meaning": "1.(of a disease or poison) extremely severe or harmful in its effects. 2. bitterly hostile."
+  },
+  {
+    "i": 408,
+    "group": 15,
+    "word": "consensus",
+    "meaning": "a general agreement."
+  },
+  {
+    "i": 409,
+    "group": 15,
+    "word": "exploitative",
+    "meaning": "making use of a situation or treating others unfairly in order to gain an advantage or benefit."
+  },
+  {
+    "i": 410,
+    "group": 15,
+    "word": "scintillating",
+    "meaning": "1. sparkling or shining brightly. 2. brilliantly and excitingly clever or skilful."
+  },
+  {
+    "i": 411,
+    "group": 15,
+    "word": "volatile",
+    "meaning": "1. (of a substance) easily evaporated at normal temperatures. 2. liable to change rapidly and unpredictably, especially for the worse."
+  },
+  {
+    "i": 412,
+    "group": 15,
+    "word": "distort",
+    "meaning": "1. pull or twist out of shape. 2. give a misleading or false account or impression of. 3. change the form of (an electrical signal or sound wave) during transmission, amplification, or other processing."
+  },
+  {
+    "i": 413,
+    "group": 15,
+    "word": "gratify",
+    "meaning": "give (someone) pleasure or satisfaction."
+  },
+  {
+    "i": 414,
+    "group": 15,
+    "word": "sensational",
+    "meaning": "causing great public interest and excitement."
+  },
+  {
+    "i": 415,
+    "group": 16,
+    "word": "antedate",
+    "meaning": "precede in time; come before (something) in date."
+  },
+  {
+    "i": 416,
+    "group": 16,
+    "word": "evade",
+    "meaning": "escape or avoid (someone or something), especially by guile or trickery."
+  },
+  {
+    "i": 417,
+    "group": 16,
+    "word": "inscrutable",
+    "meaning": "impossible to understand or interpret."
+  },
+  {
+    "i": 418,
+    "group": 16,
+    "word": "refine",
+    "meaning": "remove impurities or unwanted elements from (a substance), typically as part of an industrial process."
+  },
+  {
+    "i": 419,
+    "group": 16,
+    "word": "vociferous",
+    "meaning": "expressing or characterized by vehement opinions; loud and forceful."
+  },
+  {
+    "i": 420,
+    "group": 16,
+    "word": "banish",
+    "meaning": "1. send (someone) away from a country or place as an official punishment. 2. get rid of (something unwanted)."
+  },
+  {
+    "i": 421,
+    "group": 16,
+    "word": "feckless",
+    "meaning": "lacking initiative or strength of character; irresponsible."
+  },
+  {
+    "i": 422,
+    "group": 16,
+    "word": "lionize",
+    "meaning": "give a lot of public attention and approval to (someone); treat as a celebrity."
+  },
+  {
+    "i": 423,
+    "group": 16,
+    "word": "relinquish",
+    "meaning": "voluntarily cease to keep or claim; give up."
+  },
+  {
+    "i": 424,
+    "group": 16,
+    "word": "bridle",
+    "meaning": "1. show one's resentment or anger, especially by throwing up one's head and drawing in one's chin. 2. put a bridle on (a horse)."
+  },
+  {
+    "i": 425,
+    "group": 16,
+    "word": "fester",
+    "meaning": "1. (of a wound or sore) become septic; suppurate. 2. (of a negative feeling or a problem) become worse or more intense, especially through long-term neglect or indifference."
+  },
+  {
+    "i": 426,
+    "group": 16,
+    "word": "monotonous",
+    "meaning": "dull, tedious, and repetitious; lacking in variety and interest."
+  },
+  {
+    "i": 427,
+    "group": 16,
+    "word": "ruminate",
+    "meaning": "1. think deeply about something. 2. (of a ruminant) chew the cud."
+  },
+  {
+    "i": 428,
+    "group": 16,
+    "word": "comply",
+    "meaning": "act in accordance with a wish or command."
+  },
+  {
+    "i": 429,
+    "group": 16,
+    "word": "iconoclastic",
+    "meaning": "criticizing or attacking cherished beliefs or institutions."
+  },
+  {
+    "i": 430,
+    "group": 16,
+    "word": "peculiar",
+    "meaning": "1. different to what is normal or expected; strange. 2. particular; special."
+  },
+  {
+    "i": 431,
+    "group": 16,
+    "word": "skittish",
+    "meaning": "1. (of a person) playfully frivolous or unpredictable. 2. (of an animal, especially a horse) nervous or excitable; easily scared."
+  },
+  {
+    "i": 432,
+    "group": 16,
+    "word": "crestfallen",
+    "meaning": "sad and disappointed."
+  },
+  {
+    "i": 433,
+    "group": 16,
+    "word": "immure",
+    "meaning": "enclose or confine (someone) against their will."
+  },
+  {
+    "i": 434,
+    "group": 16,
+    "word": "premeditate",
+    "meaning": "think out or plan (an action, especially a crime) beforehand."
+  },
+  {
+    "i": 435,
+    "group": 16,
+    "word": "superfluous",
+    "meaning": "unnecessary, especially through being more than enough."
+  },
+  {
+    "i": 436,
+    "group": 16,
+    "word": "curtain",
+    "meaning": "Cover, conceal, or shut off, as if with a curtain."
+  },
+  {
+    "i": 437,
+    "group": 16,
+    "word": "improvise",
+    "meaning": "1. create and perform (music, drama, or verse) spontaneously or without preparation. 2. produce or make (something) from whatever is available."
+  },
+  {
+    "i": 438,
+    "group": 16,
+    "word": "profligate",
+    "meaning": "1. recklessly extravagant or wasteful in the use of resources. 2. licentious; dissolute."
+  },
+  {
+    "i": 439,
+    "group": 16,
+    "word": "thorough",
+    "meaning": "complete with regard to every detail; not superficial or partial."
+  },
+  {
+    "i": 440,
+    "group": 16,
+    "word": "elucidate",
+    "meaning": "make (something) clear; explain."
+  },
+  {
+    "i": 441,
+    "group": 16,
+    "word": "inhibit",
+    "meaning": "1. hinder, restrain, or prevent (an action or process). 2. make (someone) self-conscious and unable to act in a relaxed and natural way. 3. (in ecclesiastical law) forbid (a member of the clergy) to exercise clerical functions."
+  },
+  {
+    "i": 442,
+    "group": 16,
+    "word": "recondite",
+    "meaning": "(Of a subject or knowledge) little known; abstruse."
+  },
+  {
+    "i": 443,
+    "group": 16,
+    "word": "visionary",
+    "meaning": "1. thinking about or planning the future with imagination or wisdom. 2. relating to or having the ability to see visions in a dream or trance, or as a supernatural apparition."
+  },
+  {
+    "i": 444,
+    "group": 17,
+    "word": "acclaim",
+    "meaning": "praise enthusiastically and publicly."
+  },
+  {
+    "i": 445,
+    "group": 17,
+    "word": "contentious",
+    "meaning": "causing or likely to cause an argument; controversial."
+  },
+  {
+    "i": 446,
+    "group": 17,
+    "word": "impair",
+    "meaning": "weaken or damage (something, especially a faculty or function)."
+  },
+  {
+    "i": 447,
+    "group": 17,
+    "word": "petulant",
+    "meaning": "(of a person or their manner) childishly sulky or bad-tempered."
+  },
+  {
+    "i": 448,
+    "group": 17,
+    "word": "vexation",
+    "meaning": "the state of being annoyed, frustrated, or worried."
+  },
+  {
+    "i": 449,
+    "group": 17,
+    "word": "ascertain",
+    "meaning": "find (something) out for certain; make sure of."
+  },
+  {
+    "i": 450,
+    "group": 17,
+    "word": "disingenuous",
+    "meaning": "not candid or sincere, typically by pretending that one knows less about something than one really does."
+  },
+  {
+    "i": 451,
+    "group": 17,
+    "word": "impugn",
+    "meaning": "dispute the truth, validity, or honesty of (a statement or motive); call into question."
+  },
+  {
+    "i": 452,
+    "group": 17,
+    "word": "pithy",
+    "meaning": "1. (of language or style) terse and vigorously expressive. 2. (of a fruit or plant) containing much pith."
+  },
+  {
+    "i": 453,
+    "group": 17,
+    "word": "assertive",
+    "meaning": "having or showing a confident and forceful personality."
+  },
+  {
+    "i": 454,
+    "group": 17,
+    "word": "divulge",
+    "meaning": "make known (private or sensitive information)."
+  },
+  {
+    "i": 455,
+    "group": 17,
+    "word": "incessant",
+    "meaning": "(of something regarded as unpleasant) continuing without pause or interruption."
+  },
+  {
+    "i": 456,
+    "group": 17,
+    "word": "sanctimonious",
+    "meaning": "making a show of being morally superior to other people."
+  },
+  {
+    "i": 457,
+    "group": 17,
+    "word": "bogus",
+    "meaning": "not genuine or true (used in a disapproving manner when deception has been attempted)."
+  },
+  {
+    "i": 458,
+    "group": 17,
+    "word": "dogmatic",
+    "meaning": "inclined to lay down principles as undeniably true./opinionated"
+  },
+  {
+    "i": 459,
+    "group": 17,
+    "word": "inclined",
+    "meaning": "1. be favourably disposed towards or willing to do something. 2. have a tendency to do something. 3. lean or turn away from a given plane or direction, especially the vertical or horizontal."
+  },
+  {
+    "i": 460,
+    "group": 17,
+    "word": "sound(adj.)",
+    "meaning": "1. vibrations that travel through the air or another medium and can be heard when they reach a person's or animal's ear. 2. an idea or impression conveyed by words. 3. in good condition; not damaged, injured, or diseased."
+  },
+  {
+    "i": 461,
+    "group": 17,
+    "word": "cataclysmic",
+    "meaning": "(of a natural event) large-scale and violent."
+  },
+  {
+    "i": 462,
+    "group": 17,
+    "word": "fallacious",
+    "meaning": "based on a mistaken belief."
+  },
+  {
+    "i": 463,
+    "group": 17,
+    "word": "inveterate",
+    "meaning": "having a particular habit, activity, or interest that is long-established and unlikely to change."
+  },
+  {
+    "i": 464,
+    "group": 17,
+    "word": "tarnish",
+    "meaning": "1. damage or harm done to something. 2. dullness of color; loss of brightness."
+  },
+  {
+    "i": 465,
+    "group": 17,
+    "word": "circumscribe",
+    "meaning": "restrict (something) within limits."
+  },
+  {
+    "i": 466,
+    "group": 17,
+    "word": "foolhardy",
+    "meaning": "recklessly bold or rash."
+  },
+  {
+    "i": 467,
+    "group": 17,
+    "word": "miserly",
+    "meaning": "1. of or characteristic of a miser. 2. (of a quantity) pitiably small or inadequate."
+  },
+  {
+    "i": 468,
+    "group": 17,
+    "word": "tepid",
+    "meaning": "1. (especially of a liquid) only slightly warm; lukewarm. 2. showing little enthusiasm."
+  },
+  {
+    "i": 469,
+    "group": 17,
+    "word": "complementary",
+    "meaning": "combining in such a way as to enhance or emphasize the qualities of each other or another."
+  },
+  {
+    "i": 470,
+    "group": 17,
+    "word": "hinder",
+    "meaning": "make it difficult for (someone) to do something or for (something) to happen."
+  },
+  {
+    "i": 471,
+    "group": 17,
+    "word": "patent",
+    "meaning": "1. a government authority or licence conferring a right or title for a set period, especially the sole right to exclude others from making, using, or selling an invention. 2. easily recognizable; obvious."
+  },
+  {
+    "i": 472,
+    "group": 17,
+    "word": "upbraid",
+    "meaning": "find fault with (someone); scold."
+  },
+  {
+    "i": 473,
+    "group": 18,
+    "word": "abet",
+    "meaning": "encourage or assist (someone) to do something wrong, in particular to commit a crime."
+  },
+  {
+    "i": 474,
+    "group": 18,
+    "word": "blithe",
+    "meaning": "showing a casual and cheerful indifference considered to be callous or improper."
+  },
+  {
+    "i": 475,
+    "group": 18,
+    "word": "equitable",
+    "meaning": "fair and impartial."
+  },
+  {
+    "i": 476,
+    "group": 18,
+    "word": "noxious",
+    "meaning": "harmful, poisonous, or very unpleasant."
+  },
+  {
+    "i": 477,
+    "group": 18,
+    "word": "unseemly",
+    "meaning": "(of behaviour or actions) not proper or appropriate."
+  },
+  {
+    "i": 478,
+    "group": 18,
+    "word": "accessible",
+    "meaning": "1. (of a place) able to be reached or entered. 2. (of a person, especially one in a position of authority) friendly and easy to talk to; approachable."
+  },
+  {
+    "i": 479,
+    "group": 18,
+    "word": "contempt",
+    "meaning": "the feeling that a person or a thing is worthless or beneath consideration."
+  },
+  {
+    "i": 480,
+    "group": 18,
+    "word": "erratic",
+    "meaning": "not even or regular in pattern or movement; unpredictable."
+  },
+  {
+    "i": 481,
+    "group": 18,
+    "word": "pernicious",
+    "meaning": "having a harmful effect, especially in a gradual or subtle way."
+  },
+  {
+    "i": 482,
+    "group": 18,
+    "word": "acquisitive",
+    "meaning": "excessively interested in acquiring money or material things."
+  },
+  {
+    "i": 483,
+    "group": 18,
+    "word": "dawdle",
+    "meaning": "waste time; be slow."
+  },
+  {
+    "i": 484,
+    "group": 18,
+    "word": "industrious",
+    "meaning": "diligent and hard-working."
+  },
+  {
+    "i": 485,
+    "group": 18,
+    "word": "predicament",
+    "meaning": "a difficult, unpleasant, or embarrassing situation."
+  },
+  {
+    "i": 486,
+    "group": 18,
+    "word": "amalgamate",
+    "meaning": "combine or unite to form one organization or structure."
+  },
+  {
+    "i": 487,
+    "group": 18,
+    "word": "deflect",
+    "meaning": "1. cause (something) to change direction; turn aside from a straight course. 2. cause (someone) to deviate from an intended purpose."
+  },
+  {
+    "i": 488,
+    "group": 18,
+    "word": "inform",
+    "meaning": "1. give (someone) facts or information; tell. 2. give an essential or formative principle or quality to."
+  },
+  {
+    "i": 489,
+    "group": 18,
+    "word": "proficient",
+    "meaning": "competent or skilled in doing or using something."
+  },
+  {
+    "i": 490,
+    "group": 18,
+    "word": "attenuate",
+    "meaning": "reduce the force, effect, or value of."
+  },
+  {
+    "i": 491,
+    "group": 18,
+    "word": "discount(verb)",
+    "meaning": "1. deduct an amount from (the usual price of something). 2. regard (a possibility or fact) as being unworthy of consideration because it lacks credibility."
+  },
+  {
+    "i": 492,
+    "group": 18,
+    "word": "irksome",
+    "meaning": "irritating; annoying."
+  },
+  {
+    "i": 493,
+    "group": 18,
+    "word": "prolix",
+    "meaning": "(of speech or writing) using or containing too many words; tediously lengthy."
+  },
+  {
+    "i": 494,
+    "group": 18,
+    "word": "augment",
+    "meaning": "make (something) greater by adding to it; increase."
+  },
+  {
+    "i": 495,
+    "group": 18,
+    "word": "dissident(adj.)",
+    "meaning": "a person who opposes official policy, especially that of an authoritarian state."
+  },
+  {
+    "i": 496,
+    "group": 18,
+    "word": "manacle",
+    "meaning": "one of two metal bands joined by a chain, for fastening a person's hands or ankles./shackles"
+  },
+  {
+    "i": 497,
+    "group": 18,
+    "word": "scorn",
+    "meaning": "a feeling and expression of contempt or disdain for someone or something."
+  },
+  {
+    "i": 498,
+    "group": 18,
+    "word": "aversion",
+    "meaning": "a strong dislike or disinclination."
+  },
+  {
+    "i": 499,
+    "group": 18,
+    "word": "efficacious",
+    "meaning": "(of something inanimate or abstract) successful in producing a desired or intended result; effective."
+  },
+  {
+    "i": 500,
+    "group": 18,
+    "word": "modest",
+    "meaning": "1. unassuming in the estimation of one's abilities or achievements. 2. (of an amount, rate, or level) relatively moderate, limited, or small."
+  },
+  {
+    "i": 501,
+    "group": 18,
+    "word": "subordinate",
+    "meaning": "of less or secondary importance."
+  },
+  {
+    "i": 502,
+    "group": 19,
+    "word": "acolyte",
+    "meaning": "a person assisting a priest in a religious service or procession."
+  },
+  {
+    "i": 503,
+    "group": 19,
+    "word": "dissent",
+    "meaning": "hold or express opinions that are at variance with those commonly or officially held."
+  },
+  {
+    "i": 504,
+    "group": 19,
+    "word": "gawky",
+    "meaning": "nervously awkward and ungainly."
+  },
+  {
+    "i": 505,
+    "group": 19,
+    "word": "parochial",
+    "meaning": "having a limited or narrow outlook or scope."
+  },
+  {
+    "i": 506,
+    "group": 19,
+    "word": "viable",
+    "meaning": "capable of working successfully;feasible"
+  },
+  {
+    "i": 507,
+    "group": 19,
+    "word": "anoint",
+    "meaning": "1. smear or rub with oil, typically as part of a religious ceremony. 2. nominate or choose (someone) as successor to or leading candidate for a position."
+  },
+  {
+    "i": 508,
+    "group": 19,
+    "word": "distil",
+    "meaning": "1. purify (a liquid) by heating it so that it vaporizes, then cooling and condensing the vapour and collecting the resulting liquid."
+  },
+  {
+    "i": 509,
+    "group": 19,
+    "word": "inveigle",
+    "meaning": "persuade (someone) to do something by means of deception or flattery."
+  },
+  {
+    "i": 510,
+    "group": 19,
+    "word": "pedestrian",
+    "meaning": "1. a person walking rather than travelling in a vehicle. 2. lacking inspiration or excitement; dull."
+  },
+  {
+    "i": 511,
+    "group": 19,
+    "word": "base",
+    "meaning": "1. use (something specified) as the foundation or starting point for something. 2. (adjective)without moral principles; ignoble."
+  },
+  {
+    "i": 512,
+    "group": 19,
+    "word": "dubious",
+    "meaning": "1. hesitating or doubting. 2. not to be relied upon; suspect."
+  },
+  {
+    "i": 513,
+    "group": 19,
+    "word": "jettison",
+    "meaning": "abandon or discard (someone or something that is no longer wanted)."
+  },
+  {
+    "i": 514,
+    "group": 19,
+    "word": "prevaricate",
+    "meaning": "speak or act in an evasive way."
+  },
+  {
+    "i": 515,
+    "group": 19,
+    "word": "coercion",
+    "meaning": "the action or practice of persuading someone to do something by using force or threats."
+  },
+  {
+    "i": 516,
+    "group": 19,
+    "word": "ebullient",
+    "meaning": "cheerful and full of energy."
+  },
+  {
+    "i": 517,
+    "group": 19,
+    "word": "mendacity",
+    "meaning": "untruthfulness."
+  },
+  {
+    "i": 518,
+    "group": 19,
+    "word": "prime(verb)",
+    "meaning": "1. of first importance; main. 2. the state or time of greatest vigour or success in a person's life. 3. make (something) ready for use or action."
+  },
+  {
+    "i": 519,
+    "group": 19,
+    "word": "coin",
+    "meaning": "1. invent 2. a flat disc or piece of metal with an official stamp, used as money."
+  },
+  {
+    "i": 520,
+    "group": 19,
+    "word": "facetious",
+    "meaning": "treating serious issues with deliberately inappropriate humour; flippant."
+  },
+  {
+    "i": 521,
+    "group": 19,
+    "word": "munificent",
+    "meaning": "characterized by or displaying great generosity."
+  },
+  {
+    "i": 522,
+    "group": 19,
+    "word": "radical",
+    "meaning": "1. (especially of change or action) relating to or affecting the fundamental nature of something; far-reaching or thorough. 2. advocating or based on thorough or complete political or social change"
+  },
+  {
+    "i": 523,
+    "group": 19,
+    "word": "cunning",
+    "meaning": "having or showing skill in achieving one's ends by deceit or evasion."
+  },
+  {
+    "i": 524,
+    "group": 19,
+    "word": "fallible",
+    "meaning": "capable of making mistakes or being wrong."
+  },
+  {
+    "i": 525,
+    "group": 19,
+    "word": "naive",
+    "meaning": "(of a person or action) showing a lack of experience, wisdom, or judgement."
+  },
+  {
+    "i": 526,
+    "group": 19,
+    "word": "temporal",
+    "meaning": "1. relating to worldly as opposed to spiritual affairs; secular. 2. relating to time."
+  },
+  {
+    "i": 527,
+    "group": 19,
+    "word": "discomfort",
+    "meaning": "A feeling of slight pain, physical unease, or mild embarrassment."
+  },
+  {
+    "i": 528,
+    "group": 19,
+    "word": "florid",
+    "meaning": "1. excessively intricate or elaborate. 2. having a red or flushed complexion."
+  },
+  {
+    "i": 529,
+    "group": 19,
+    "word": "noble",
+    "meaning": "1. belonging by rank, title, or birth to the aristocracy. 2. having or showing fine personal qualities or high moral principles."
+  },
+  {
+    "i": 530,
+    "group": 19,
+    "word": "transitory",
+    "meaning": "not permanent."
+  },
+  {
+    "i": 531,
+    "group": 20,
+    "word": "abreast",
+    "meaning": "1.side by side and facing the same way. 2. alongside or level with something."
+  },
+  {
+    "i": 532,
+    "group": 20,
+    "word": "harbinger",
+    "meaning": "a person or thing that announces or signals the approach of another./indicator"
+  },
+  {
+    "i": 533,
+    "group": 20,
+    "word": "modish",
+    "meaning": "conforming to or following what is currently popular and fashionable."
+  },
+  {
+    "i": 534,
+    "group": 20,
+    "word": "slander",
+    "meaning": "make false and damaging statements about (someone)."
+  },
+  {
+    "i": 535,
+    "group": 20,
+    "word": "woeful",
+    "meaning": "1. characterized by, expressive of, or causing sorrow or misery. 2. very bad; deplorable."
+  },
+  {
+    "i": 536,
+    "group": 20,
+    "word": "confound",
+    "meaning": "1. cause surprise or confusion in (someone), especially by not according with their expectations. 2. mix up (something) with something else."
+  },
+  {
+    "i": 537,
+    "group": 20,
+    "word": "intrinsic",
+    "meaning": "belonging naturally; essential."
+  },
+  {
+    "i": 538,
+    "group": 20,
+    "word": "nascent",
+    "meaning": "(especially of a process or organization) just coming into existence and beginning to display signs of future potential."
+  },
+  {
+    "i": 539,
+    "group": 20,
+    "word": "stalwart",
+    "meaning": "loyal, reliable, and hard-working."
+  },
+  {
+    "i": 540,
+    "group": 20,
+    "word": "digression",
+    "meaning": "a temporary departure from the main subject in speech or writing."
+  },
+  {
+    "i": 541,
+    "group": 20,
+    "word": "largesse",
+    "meaning": "generosity in bestowing money or gifts upon others."
+  },
+  {
+    "i": 542,
+    "group": 20,
+    "word": "perennial",
+    "meaning": "lasting or existing for a long or apparently infinite time; enduring or continually recurring."
+  },
+  {
+    "i": 543,
+    "group": 20,
+    "word": "supplicate",
+    "meaning": "ask or beg for something earnestly or humbly."
+  },
+  {
+    "i": 544,
+    "group": 20,
+    "word": "discrepancy",
+    "meaning": "an illogical or surprising lack of compatibility or similarity between two or more facts."
+  },
+  {
+    "i": 545,
+    "group": 20,
+    "word": "libertine",
+    "meaning": "1.a person, especially a man, who freely indulges in sensual pleasures without regard to moral principles. 2. a freethinker in matters of religion."
+  },
+  {
+    "i": 546,
+    "group": 20,
+    "word": "pious",
+    "meaning": "1. devoutly religious. 2. (of a hope) sincere but unlikely to be fulfilled."
+  },
+  {
+    "i": 547,
+    "group": 20,
+    "word": "terse",
+    "meaning": "sparing in the use of words; abrupt."
+  },
+  {
+    "i": 548,
+    "group": 20,
+    "word": "expedient(adj.)",
+    "meaning": "(of an action) convenient and practical although possibly improper or immoral."
+  },
+  {
+    "i": 549,
+    "group": 20,
+    "word": "malfeasance",
+    "meaning": "Wrongdoing, especially by a public official."
+  },
+  {
+    "i": 550,
+    "group": 20,
+    "word": "providential",
+    "meaning": "1. occurring at a favourable time; opportune. 2. involving divine foresight or providence."
+  },
+  {
+    "i": 551,
+    "group": 20,
+    "word": "tirade",
+    "meaning": "a long, angry speech of criticism or accusation."
+  },
+  {
+    "i": 552,
+    "group": 20,
+    "word": "fabricate",
+    "meaning": "1. invent (something) in order to deceive. 2. construct or manufacture (an industrial product), especially from prepared components."
+  },
+  {
+    "i": 553,
+    "group": 20,
+    "word": "manifest",
+    "meaning": "1. show (a quality or feeling) by one's acts or appearance; demonstrate. 2. a document listing a ship's contents, cargo, passengers, and crew, for the use of customs officers."
+  },
+  {
+    "i": 554,
+    "group": 20,
+    "word": "prowess",
+    "meaning": "1. skill or expertise in a particular activity or field. 2. bravery in battle."
+  },
+  {
+    "i": 555,
+    "group": 20,
+    "word": "universal",
+    "meaning": "relating to or done by all people or things in the world or in a particular group; applicable to all cases./ubiquitous"
+  },
+  {
+    "i": 556,
+    "group": 20,
+    "word": "glum",
+    "meaning": "looking or feeling dejected; morose."
+  },
+  {
+    "i": 557,
+    "group": 20,
+    "word": "minute",
+    "meaning": "1. so small as to be insignificant. 2. (of an investigation or account) taking the smallest points into consideration; precise and meticulous. 3.a summarized record of the proceedings at a meeting."
+  },
+  {
+    "i": 558,
+    "group": 20,
+    "word": "schism",
+    "meaning": "a split or division between strongly opposed sections or parties, caused by differences in opinion or belief."
+  },
+  {
+    "i": 559,
+    "group": 20,
+    "word": "vanquish",
+    "meaning": "defeat thoroughly./conquer"
+  },
+  {
+    "i": 560,
+    "group": 21,
+    "word": "abject",
+    "meaning": "1. (of something bad) experienced or present to the maximum degree. 2. (of a person or their behaviour) completely without pride or dignity; self-abasing."
+  },
+  {
+    "i": 561,
+    "group": 21,
+    "word": "delusion",
+    "meaning": "1. an idiosyncratic belief or impression maintained despite being contradicted by reality or rational argument. 2. the action of deluding or the state of being deluded./deception"
+  },
+  {
+    "i": 562,
+    "group": 21,
+    "word": "fortuitous",
+    "meaning": "happening by chance rather than intention./happening by a lucky chance; fortunate."
+  },
+  {
+    "i": 563,
+    "group": 21,
+    "word": "mutiny(Noun)",
+    "meaning": "an open rebellion against the proper authorities, especially by soldiers or sailors against their officers."
+  },
+  {
+    "i": 564,
+    "group": 21,
+    "word": "supple",
+    "meaning": "bending and moving easily and gracefully; flexible."
+  },
+  {
+    "i": 565,
+    "group": 21,
+    "word": "amicable",
+    "meaning": "characterized by friendliness and absence of discord."
+  },
+  {
+    "i": 566,
+    "group": 21,
+    "word": "dispense",
+    "meaning": "1. distribute or provide (a service or information) to a number of people. 2. manage without or get rid of."
+  },
+  {
+    "i": 567,
+    "group": 21,
+    "word": "goad",
+    "meaning": "1. provoke or annoy (someone) so as to stimulate an action or reaction. 2. drive (an animal) with a spiked stick."
+  },
+  {
+    "i": 568,
+    "group": 21,
+    "word": "paradoxical",
+    "meaning": "seemingly absurd or self-contradictory."
+  },
+  {
+    "i": 569,
+    "group": 21,
+    "word": "valour",
+    "meaning": "great courage in the face of danger, especially in battle."
+  },
+  {
+    "i": 570,
+    "group": 21,
+    "word": "animosity",
+    "meaning": "strong hostility."
+  },
+  {
+    "i": 571,
+    "group": 21,
+    "word": "eloquent",
+    "meaning": "fluent or persuasive in speaking or writing."
+  },
+  {
+    "i": 572,
+    "group": 21,
+    "word": "imminent",
+    "meaning": "about to happen"
+  },
+  {
+    "i": 573,
+    "group": 21,
+    "word": "perseverance",
+    "meaning": "persistence in doing something despite difficulty or delay in achieving success."
+  },
+  {
+    "i": 574,
+    "group": 21,
+    "word": "aver",
+    "meaning": "state or assert to be the case."
+  },
+  {
+    "i": 575,
+    "group": 21,
+    "word": "enthral",
+    "meaning": "capture the fascinated attention of."
+  },
+  {
+    "i": 576,
+    "group": 21,
+    "word": "incontrovertible",
+    "meaning": "not able to be denied or disputed."
+  },
+  {
+    "i": 577,
+    "group": 21,
+    "word": "render",
+    "meaning": "1. provide or give (a service, help, etc.). 2.cause to be or become; make. 3.represent or depict artistically. 4. covertly send (a foreign criminal or terrorist suspect) for interrogation abroad; subject to extraordinary rendition. 5. melt down (fat) in order to clarify it. 6. cover (stone or brick) with a coat of plaster."
+  },
+  {
+    "i": 578,
+    "group": 21,
+    "word": "barrage",
+    "meaning": "1.bombard (someone) with questions, criticisms, complaints, etc. 2. an artificial barrier across a river or estuary to prevent flooding, aid irrigation or navigation, or to generate electricity by tidal power."
+  },
+  {
+    "i": 579,
+    "group": 21,
+    "word": "eradicate",
+    "meaning": "destroy completely; put an end to."
+  },
+  {
+    "i": 580,
+    "group": 21,
+    "word": "itinerant",
+    "meaning": "travelling from place to place."
+  },
+  {
+    "i": 581,
+    "group": 21,
+    "word": "repertoire",
+    "meaning": "1. a stock of plays, dances, or items that a company or a performer knows or is prepared to perform. 2. a stock of skills or types of behavior that a person habitually uses."
+  },
+  {
+    "i": 582,
+    "group": 21,
+    "word": "cathartic",
+    "meaning": "providing psychological relief through the open expression of strong emotions; causing catharsis."
+  },
+  {
+    "i": 583,
+    "group": 21,
+    "word": "fledgling",
+    "meaning": "a person or organization that is immature, inexperienced, or underdeveloped."
+  },
+  {
+    "i": 584,
+    "group": 21,
+    "word": "magnanimous",
+    "meaning": "generous or forgiving, especially towards a rival or less powerful person."
+  },
+  {
+    "i": 585,
+    "group": 21,
+    "word": "resilient",
+    "meaning": "1. (of a person or animal) able to withstand or recover quickly from difficult conditions. 2. (of a substance or object) able to recoil or spring back into shape after bending, stretching, or being compressed."
+  },
+  {
+    "i": 586,
+    "group": 21,
+    "word": "decipher",
+    "meaning": "succeed in understanding, interpreting, or identifying (something)."
+  },
+  {
+    "i": 587,
+    "group": 21,
+    "word": "fortitude",
+    "meaning": "courage in pain or adversity."
+  },
+  {
+    "i": 588,
+    "group": 21,
+    "word": "meritorious",
+    "meaning": "deserving reward or praise."
+  },
+  {
+    "i": 589,
+    "group": 21,
+    "word": "resolute",
+    "meaning": "admirably purposeful, determined, and unwavering."
+  },
+  {
+    "i": 590,
+    "group": 22,
+    "word": "cumbersome",
+    "meaning": "large or heavy and therefore difficult to carry or use; unwieldy./slow or complicated and therefore inefficient."
+  },
+  {
+    "i": 591,
+    "group": 22,
+    "word": "heterodox",
+    "meaning": "not conforming with accepted or orthodox standards or beliefs."
+  },
+  {
+    "i": 592,
+    "group": 22,
+    "word": "exonerate",
+    "meaning": "1. (of an official body) absolve (someone) from blame for a fault or wrongdoing. 2. release someone from (a duty or obligation)."
+  },
+  {
+    "i": 593,
+    "group": 22,
+    "word": "renege",
+    "meaning": "go back on a promise, undertaking, or contract."
+  },
+  {
+    "i": 594,
+    "group": 22,
+    "word": "falter",
+    "meaning": "lose strength or momentum."
+  },
+  {
+    "i": 595,
+    "group": 22,
+    "word": "unprecedented",
+    "meaning": "never done or known before."
+  },
+  {
+    "i": 596,
+    "group": 22,
+    "word": "fervent",
+    "meaning": "having or displaying a passionate intensity."
+  },
+  {
+    "i": 597,
+    "group": 22,
+    "word": "implicit",
+    "meaning": "1. suggested though not directly expressed. 2. always to be found in; essentially connected with. 3. with no qualification or question; absolute."
+  },
+  {
+    "i": 598,
+    "group": 22,
+    "word": "arresting",
+    "meaning": "1. striking; eye-catching. 2. denoting a person or agency that seizes and detains someone by legal authority."
+  },
+  {
+    "i": 599,
+    "group": 22,
+    "word": "chastise",
+    "meaning": "rebuke or reprimand severely./scold"
+  },
+  {
+    "i": 600,
+    "group": 22,
+    "word": "stint",
+    "meaning": "Be economical or frugal about, especially to an excessive degree; (as a noun) a fixed or allotted period of work."
+  },
+  {
+    "i": 601,
+    "group": 22,
+    "word": "gaffe",
+    "meaning": "an unintentional act or remark causing embarrassment to its originator; a blunder."
+  },
+  {
+    "i": 602,
+    "group": 22,
+    "word": "phlegmatic",
+    "meaning": "(of a person) having an unemotional and stolidly calm disposition."
+  },
+  {
+    "i": 603,
+    "group": 22,
+    "word": "obstinate",
+    "meaning": "stubbornly refusing to change one's opinion or chosen course of action, despite attempts to persuade one to do so."
+  },
+  {
+    "i": 604,
+    "group": 22,
+    "word": "extrapolate",
+    "meaning": "extend the application of (a method or conclusion) to an unknown situation by assuming that existing trends will continue or similar methods will be applicable."
+  },
+  {
+    "i": 605,
+    "group": 22,
+    "word": "temper(verb)",
+    "meaning": "1. a person's state of mind seen in terms of their being angry or calm. 2. the degree of hardness and elasticity in steel or other metal. 3. act as a neutralizing or counterbalancing force to (something)."
+  },
+  {
+    "i": 606,
+    "group": 22,
+    "word": "propensity",
+    "meaning": "an inclination or natural tendency to behave in a particular way."
+  },
+  {
+    "i": 607,
+    "group": 22,
+    "word": "vivacious",
+    "meaning": "(especially of a woman) attractively lively and animated."
+  },
+  {
+    "i": 608,
+    "group": 22,
+    "word": "liability",
+    "meaning": "1. the state of being legally responsible for something. 2. a person or thing whose presence or behaviour is likely to put one at a disadvantage."
+  },
+  {
+    "i": 609,
+    "group": 22,
+    "word": "painstaking",
+    "meaning": "done with or employing great care and thoroughness."
+  },
+  {
+    "i": 610,
+    "group": 22,
+    "word": "foment",
+    "meaning": "instigate or stir up (an undesirable or violent sentiment or course of action)."
+  },
+  {
+    "i": 611,
+    "group": 22,
+    "word": "histrionic(noun)",
+    "meaning": "excessively theatrical or dramatic in character or style."
+  },
+  {
+    "i": 612,
+    "group": 22,
+    "word": "euphoric",
+    "meaning": "characterized by or feeling intense excitement and happiness."
+  },
+  {
+    "i": 613,
+    "group": 22,
+    "word": "economy",
+    "meaning": "1. the state of a country or region in terms of the production and consumption of goods and services and the supply of money. 2. careful management of available resources."
+  },
+  {
+    "i": 614,
+    "group": 22,
+    "word": "embellish",
+    "meaning": "make (something) more attractive by the addition of decorative details or features."
+  },
+  {
+    "i": 615,
+    "group": 22,
+    "word": "prodigious",
+    "meaning": "remarkably or impressively great in extent, size, or degree."
+  },
+  {
+    "i": 616,
+    "group": 22,
+    "word": "elementary",
+    "meaning": "1. relating to the rudiments of a subject. 2. not decomposable into elements or other primary constituents."
+  },
+  {
+    "i": 617,
+    "group": 22,
+    "word": "qualm",
+    "meaning": "an uneasy feeling of doubt, worry, or fear, especially about one's own conduct; a misgiving."
+  },
+  {
+    "i": 618,
+    "group": 22,
+    "word": "inviolate",
+    "meaning": "free or safe from injury or violation."
+  },
+  {
+    "i": 619,
+    "group": 22,
+    "word": "tentative",
+    "meaning": "1. not certain or fixed; provisional. 2. done without confidence; hesitant."
+  },
+  {
+    "i": 620,
+    "group": 23,
+    "word": "intermittent",
+    "meaning": "occurring at irregular intervals; not continuous or steady."
+  },
+  {
+    "i": 621,
+    "group": 23,
+    "word": "mettlesome",
+    "meaning": "(of a person or animal) full of spirit and courage; lively."
+  },
+  {
+    "i": 622,
+    "group": 23,
+    "word": "replenish",
+    "meaning": "restore (a stock or supply) to a former level or condition."
+  },
+  {
+    "i": 623,
+    "group": 23,
+    "word": "vigilant",
+    "meaning": "keeping careful watch for possible danger or difficulties."
+  },
+  {
+    "i": 624,
+    "group": 23,
+    "word": "commence",
+    "meaning": "begin."
+  },
+  {
+    "i": 625,
+    "group": 23,
+    "word": "profound",
+    "meaning": "1. (of a state, quality, or emotion) very great or intense. 2. (of a person or statement) having or showing great knowledge or insight."
+  },
+  {
+    "i": 626,
+    "group": 23,
+    "word": "astute",
+    "meaning": "having or showing an ability to accurately assess situations or people and turn this to one's advantage."
+  },
+  {
+    "i": 627,
+    "group": 23,
+    "word": "evoke",
+    "meaning": "1. bring or recall (a feeling, memory, or image) to the conscious mind. 2. invoke (a spirit or deity)."
+  },
+  {
+    "i": 628,
+    "group": 23,
+    "word": "headstrong",
+    "meaning": "energetically wilful and determined."
+  },
+  {
+    "i": 629,
+    "group": 23,
+    "word": "neutralize",
+    "meaning": "make (something) ineffective by applying an opposite force or effect."
+  },
+  {
+    "i": 630,
+    "group": 23,
+    "word": "propagate",
+    "meaning": "1. spread and promote (an idea, theory, etc.) widely. 2. breed specimens of (a plant or animal) by natural processes from the parent stock."
+  },
+  {
+    "i": 631,
+    "group": 23,
+    "word": "fawn(Verb)",
+    "meaning": "1. (of a person) give a servile display of exaggerated flattery or affection, typically in order to gain favour. 2. (of a deer) produce young."
+  },
+  {
+    "i": 632,
+    "group": 23,
+    "word": "ire",
+    "meaning": "anger."
+  },
+  {
+    "i": 633,
+    "group": 23,
+    "word": "convalescent",
+    "meaning": "(of a person) recovering from an illness or medical treatment."
+  },
+  {
+    "i": 634,
+    "group": 23,
+    "word": "allusive",
+    "meaning": "using or containing suggestion rather than explicit mention."
+  },
+  {
+    "i": 635,
+    "group": 23,
+    "word": "precipitous",
+    "meaning": "1. (of an action) done suddenly and without careful consideration. 2. dangerously high or steep."
+  },
+  {
+    "i": 636,
+    "group": 23,
+    "word": "languid",
+    "meaning": "1. (of a person, manner, or gesture) having or showing a disinclination for physical exertion or effort. 2. weak or faint from illness or fatigue."
+  },
+  {
+    "i": 637,
+    "group": 23,
+    "word": "nonplussed",
+    "meaning": "so surprised and confused that one is unsure how to react."
+  },
+  {
+    "i": 638,
+    "group": 23,
+    "word": "glib",
+    "meaning": "(of words or a speaker) fluent but insincere and shallow."
+  },
+  {
+    "i": 639,
+    "group": 23,
+    "word": "repercussion",
+    "meaning": "an unintended consequence of an event or action, especially an unwelcome one."
+  },
+  {
+    "i": 640,
+    "group": 23,
+    "word": "mollify",
+    "meaning": "appease the anger or anxiety of (someone)."
+  },
+  {
+    "i": 641,
+    "group": 23,
+    "word": "fret",
+    "meaning": "1. be constantly or visibly anxious. 2. gradually wear away (something) by rubbing or gnawing. 3. flow or move in small waves."
+  },
+  {
+    "i": 642,
+    "group": 23,
+    "word": "curb(Noun)",
+    "meaning": "1. a check or restraint on something. 2. a type of bit with a strap or chain attached which passes under a horse's lower jaw, used as a check."
+  },
+  {
+    "i": 643,
+    "group": 23,
+    "word": "regress",
+    "meaning": "return to a former or less developed state."
+  },
+  {
+    "i": 644,
+    "group": 23,
+    "word": "pretentious",
+    "meaning": "attempting to impress by affecting greater importance or merit than is actually possessed."
+  },
+  {
+    "i": 645,
+    "group": 23,
+    "word": "decry",
+    "meaning": "publicly denounce."
+  },
+  {
+    "i": 646,
+    "group": 23,
+    "word": "lull",
+    "meaning": "1. make (someone) feel deceptively secure or confident. 2. calm or send to sleep, typically with soothing sounds or movements. 3.a temporary interval of quiet or lack of activity."
+  },
+  {
+    "i": 647,
+    "group": 23,
+    "word": "refute",
+    "meaning": "prove (a statement or theory) to be wrong or false; disprove."
+  },
+  {
+    "i": 648,
+    "group": 23,
+    "word": "duress",
+    "meaning": "threats, violence, constraints, or other action used to coerce someone into doing something against their will or better judgement."
+  },
+  {
+    "i": 649,
+    "group": 23,
+    "word": "recourse",
+    "meaning": "a source of help in a difficult situation."
+  },
+  {
+    "i": 650,
+    "group": 24,
+    "word": "exorcise",
+    "meaning": "1. completely remove (something unpleasant) from one's mind or memory. 2. rid (a person or place) of a supposed evil spirit."
+  },
+  {
+    "i": 651,
+    "group": 24,
+    "word": "oblivion",
+    "meaning": "The state of being unaware of what is happening around one; unconsciousness; the state of being forgotten."
+  },
+  {
+    "i": 652,
+    "group": 24,
+    "word": "buoyant",
+    "meaning": "1. able or tending to keep afloat or rise to the top of a liquid or gas. 2. cheerful and optimistic. 3. (of an economy, business, or market) involving or engaged in much successful trade or activity."
+  },
+  {
+    "i": 653,
+    "group": 24,
+    "word": "perpetrate",
+    "meaning": "carry out or commit (a harmful, illegal, or immoral action)."
+  },
+  {
+    "i": 654,
+    "group": 24,
+    "word": "finicky",
+    "meaning": "(of a person) fussy about their needs or requirements./showing or requiring great attention to detail."
+  },
+  {
+    "i": 655,
+    "group": 24,
+    "word": "plaintive",
+    "meaning": "sounding sad and mournful."
+  },
+  {
+    "i": 656,
+    "group": 24,
+    "word": "benevolent",
+    "meaning": "well meaning and kindly./(of an organization) serving a charitable rather than a profit-making purpose."
+  },
+  {
+    "i": 657,
+    "group": 24,
+    "word": "subside",
+    "meaning": "1. become less intense, violent, or severe. 2.(of water) go down to a lower or the normal level."
+  },
+  {
+    "i": 658,
+    "group": 24,
+    "word": "assail",
+    "meaning": "make a concerted or violent attack on./ criticize strongly"
+  },
+  {
+    "i": 659,
+    "group": 24,
+    "word": "surmount",
+    "meaning": "1. overcome (a difficulty or obstacle). 2. stand or be placed on top of."
+  },
+  {
+    "i": 660,
+    "group": 24,
+    "word": "intertwine",
+    "meaning": "Twist or twine together; cause to become entangled."
+  },
+  {
+    "i": 661,
+    "group": 24,
+    "word": "condone",
+    "meaning": "accept (behaviour that is considered morally wrong or offensive)."
+  },
+  {
+    "i": 662,
+    "group": 24,
+    "word": "contravene",
+    "meaning": "offend against the prohibition or order of (a law, treaty, or code of conduct)./conflict with (a right, principle, etc.), especially to its detriment."
+  },
+  {
+    "i": 663,
+    "group": 24,
+    "word": "escalate",
+    "meaning": "increase rapidly./make or become more intense or serious."
+  },
+  {
+    "i": 664,
+    "group": 24,
+    "word": "berate",
+    "meaning": "scold or criticize (someone) angrily."
+  },
+  {
+    "i": 665,
+    "group": 24,
+    "word": "jeopardize",
+    "meaning": "put (someone or something) into a situation in which there is a danger of loss, harm, or failure."
+  },
+  {
+    "i": 666,
+    "group": 24,
+    "word": "reiterate",
+    "meaning": "say something again or a number of times, typically for emphasis or clarity."
+  },
+  {
+    "i": 667,
+    "group": 24,
+    "word": "denounce",
+    "meaning": "publicly declare to be wrong or evil./inform against."
+  },
+  {
+    "i": 668,
+    "group": 24,
+    "word": "quiescent",
+    "meaning": "in a state or period of inactivity or dormancy."
+  },
+  {
+    "i": 669,
+    "group": 24,
+    "word": "disinterested",
+    "meaning": "1. not influenced by considerations of personal advantage. 2. having or feeling no interest in something; uninterested."
+  },
+  {
+    "i": 670,
+    "group": 24,
+    "word": "poignant",
+    "meaning": "evoking a keen sense of sadness or regret."
+  },
+  {
+    "i": 671,
+    "group": 24,
+    "word": "foil",
+    "meaning": "1. prevent (something considered wrong or undesirable) from succeeding. 2. frustrate the efforts or plans of."
+  },
+  {
+    "i": 672,
+    "group": 24,
+    "word": "mercurial",
+    "meaning": "1. subject to sudden or unpredictable changes of mood or mind. 2. of or containing the element mercury."
+  },
+  {
+    "i": 673,
+    "group": 24,
+    "word": "buttress",
+    "meaning": "1. provide (a building or structure) with buttresses. 2. increase the strength of or justification for; reinforce."
+  },
+  {
+    "i": 674,
+    "group": 24,
+    "word": "inundate",
+    "meaning": "1. overwhelm (someone) with things or people to be dealt with. 2. flood."
+  },
+  {
+    "i": 675,
+    "group": 24,
+    "word": "deviate",
+    "meaning": "depart from usual or accepted standards."
+  },
+  {
+    "i": 676,
+    "group": 24,
+    "word": "despotic",
+    "meaning": "of or typical of a despot; tyrannical."
+  },
+  {
+    "i": 677,
+    "group": 25,
+    "word": "bereft",
+    "meaning": "1. deprived of or lacking (something). 2. (of a person) sad and lonely, especially through someone's death or departure."
+  },
+  {
+    "i": 678,
+    "group": 25,
+    "word": "steadfast",
+    "meaning": "resolutely or dutifully firm and unwavering."
+  },
+  {
+    "i": 679,
+    "group": 25,
+    "word": "appropriate",
+    "meaning": "1. take (something) for one's own use, typically without the owner's permission. 2. devote (money or assets) to a special purpose. 3. suitable or proper in the circumstances."
+  },
+  {
+    "i": 680,
+    "group": 25,
+    "word": "exhort",
+    "meaning": "strongly encourage or urge (someone) to do something."
+  },
+  {
+    "i": 681,
+    "group": 25,
+    "word": "captious",
+    "meaning": "tending to find fault or raise petty objections."
+  },
+  {
+    "i": 682,
+    "group": 25,
+    "word": "frailty",
+    "meaning": "the condition of being weak and delicate./weakness in character or morals."
+  },
+  {
+    "i": 683,
+    "group": 25,
+    "word": "archetype",
+    "meaning": "1. a very typical example of a certain person or thing. 2. an original which has been imitated; a prototype."
+  },
+  {
+    "i": 684,
+    "group": 25,
+    "word": "rhetoric",
+    "meaning": "the art of effective or persuasive speaking or writing, especially the exploitation of figures of speech and other compositional techniques."
+  },
+  {
+    "i": 685,
+    "group": 25,
+    "word": "poise",
+    "meaning": "1. graceful and elegant bearing in a person. 2. be or cause to be balanced or suspended./be ready and prepared to do something."
+  },
+  {
+    "i": 686,
+    "group": 25,
+    "word": "disentangle",
+    "meaning": "free (something or someone) from something that they are entangled with."
+  },
+  {
+    "i": 687,
+    "group": 25,
+    "word": "relent",
+    "meaning": "abandon or mitigate a severe or harsh attitude, especially by finally yielding to a request./become less severe."
+  },
+  {
+    "i": 688,
+    "group": 25,
+    "word": "conspire",
+    "meaning": "1. make secret plans jointly to commit an unlawful or harmful act. 2. (of events or circumstances) seem to be working together to bring about a particular negative result."
+  },
+  {
+    "i": 689,
+    "group": 25,
+    "word": "adept",
+    "meaning": "very skilled or proficient at something."
+  },
+  {
+    "i": 690,
+    "group": 25,
+    "word": "pomposity",
+    "meaning": "the quality of being pompous; self-importance."
+  },
+  {
+    "i": 691,
+    "group": 25,
+    "word": "grievance",
+    "meaning": "a real or imagined cause for complaint, especially unfair treatment"
+  },
+  {
+    "i": 692,
+    "group": 25,
+    "word": "whimsical",
+    "meaning": "1. playfully quaint or fanciful, especially in an appealing and amusing way. 2. acting or behaving in a capricious manner."
+  },
+  {
+    "i": 693,
+    "group": 25,
+    "word": "tedious",
+    "meaning": "too long, slow, or dull; tiresome or monotonous."
+  },
+  {
+    "i": 694,
+    "group": 25,
+    "word": "delineate",
+    "meaning": "1. describe or portray (something) precisely. 2. indicate the exact position of (a border or boundary)."
+  },
+  {
+    "i": 695,
+    "group": 25,
+    "word": "harangue",
+    "meaning": "a lengthy and aggressive speech."
+  },
+  {
+    "i": 696,
+    "group": 25,
+    "word": "proxy",
+    "meaning": "1. the authority to represent someone else, especially in voting. 2. a figure that can be used to represent the value of something in a calculation."
+  },
+  {
+    "i": 697,
+    "group": 25,
+    "word": "articulate",
+    "meaning": "having or showing the ability to speak fluently and coherently."
+  },
+  {
+    "i": 698,
+    "group": 25,
+    "word": "conclusive",
+    "meaning": "of evidence or argument) having or likely to have the effect of proving a case; decisive."
+  },
+  {
+    "i": 699,
+    "group": 25,
+    "word": "auspicious",
+    "meaning": "conducive to success; favourable./giving or being a sign of future success."
+  },
+  {
+    "i": 700,
+    "group": 25,
+    "word": "sparse",
+    "meaning": "thinly dispersed or scattered./scanty; in short supply."
+  },
+  {
+    "i": 701,
+    "group": 25,
+    "word": "suspect",
+    "meaning": "1. have an idea or impression of the existence, presence, or truth of (something) without certain proof. 2. doubt the genuineness or truth of."
+  },
+  {
+    "i": 702,
+    "group": 25,
+    "word": "vitality",
+    "meaning": "the state of being strong and active; energy."
+  },
+  {
+    "i": 703,
+    "group": 25,
+    "word": "yield",
+    "meaning": "1. produce or provide (a natural, agricultural, or industrial product). 2.give way to arguments, demands, or pressure. 3. (of a mass or structure) give way under force or pressure."
+  },
+  {
+    "i": 704,
+    "group": 25,
+    "word": "adverse",
+    "meaning": "preventing success or development; harmful; unfavourable."
+  },
+  {
+    "i": 705,
+    "group": 25,
+    "word": "play",
+    "meaning": "Activity engaged in for enjoyment or recreation; also, room for movement or scope for action."
+  },
+  {
+    "i": 706,
+    "group": 26,
+    "word": "lugubrious",
+    "meaning": "looking or sounding sad and dismal."
+  },
+  {
+    "i": 707,
+    "group": 26,
+    "word": "ingrained",
+    "meaning": "1.(of a habit, belief, or attitude) firmly fixed or established; difficult to change. 2. (of dirt or a stain) deeply embedded and thus difficult to remove."
+  },
+  {
+    "i": 708,
+    "group": 26,
+    "word": "morose",
+    "meaning": "sullen and ill-tempered."
+  },
+  {
+    "i": 709,
+    "group": 26,
+    "word": "ardent",
+    "meaning": "very enthusiastic or passionate."
+  },
+  {
+    "i": 710,
+    "group": 26,
+    "word": "lampoon",
+    "meaning": "publicly criticize (someone or something) by using ridicule, irony, or sarcasm."
+  },
+  {
+    "i": 711,
+    "group": 26,
+    "word": "transcend",
+    "meaning": "be or go beyond the range or limits of (a field of activity or conceptual sphere)."
+  },
+  {
+    "i": 712,
+    "group": 26,
+    "word": "tacit",
+    "meaning": "understood or implied without being stated."
+  },
+  {
+    "i": 713,
+    "group": 26,
+    "word": "fickle",
+    "meaning": "changing frequently, especially as regards one's loyalties or affections."
+  },
+  {
+    "i": 714,
+    "group": 26,
+    "word": "doctrinaire",
+    "meaning": "seeking to impose a doctrine in all circumstances without regard to practical considerations."
+  },
+  {
+    "i": 715,
+    "group": 26,
+    "word": "fluster",
+    "meaning": "Make (someone) agitated or confused."
+  },
+  {
+    "i": 716,
+    "group": 26,
+    "word": "exorbitant",
+    "meaning": "(of a price or amount charged) unreasonably high."
+  },
+  {
+    "i": 717,
+    "group": 26,
+    "word": "ramification",
+    "meaning": "a complex or unwelcome consequence of an action or event."
+  },
+  {
+    "i": 718,
+    "group": 26,
+    "word": "officious",
+    "meaning": "assertive of authority in a domineering way, especially with regard to trivial matters."
+  },
+  {
+    "i": 719,
+    "group": 26,
+    "word": "incidental",
+    "meaning": "1. happening as a minor accompaniment to something else. 2. occurring by chance in connection with something else. 3. happening as a result of (an activity)."
+  },
+  {
+    "i": 720,
+    "group": 26,
+    "word": "serene",
+    "meaning": "calm, peaceful, and untroubled; tranquil."
+  },
+  {
+    "i": 721,
+    "group": 26,
+    "word": "eclectic",
+    "meaning": "deriving ideas, style, or taste from a broad and diverse range of sources."
+  },
+  {
+    "i": 722,
+    "group": 26,
+    "word": "cease",
+    "meaning": "come or bring to an end."
+  },
+  {
+    "i": 723,
+    "group": 26,
+    "word": "axiomatic",
+    "meaning": "self-evident or unquestionable."
+  },
+  {
+    "i": 724,
+    "group": 26,
+    "word": "treatise",
+    "meaning": "a written work dealing formally and systematically with a subject."
+  },
+  {
+    "i": 725,
+    "group": 26,
+    "word": "apprehensive",
+    "meaning": "Anxious or fearful that something bad or unpleasant will happen."
+  },
+  {
+    "i": 726,
+    "group": 26,
+    "word": "lavish",
+    "meaning": "bestow something in generous or extravagant quantities on."
+  },
+  {
+    "i": 727,
+    "group": 26,
+    "word": "macabre",
+    "meaning": "disturbing because concerned with or causing a fear of death."
+  },
+  {
+    "i": 728,
+    "group": 26,
+    "word": "corporeal",
+    "meaning": "relating to a person's body, especially as opposed to their spirit."
+  },
+  {
+    "i": 729,
+    "group": 26,
+    "word": "carnal",
+    "meaning": "Relating to physical, especially sexual, needs and activities."
+  },
+  {
+    "i": 730,
+    "group": 26,
+    "word": "idiosyncratic",
+    "meaning": "relating to idiosyncrasy; peculiar or individual."
+  },
+  {
+    "i": 731,
+    "group": 26,
+    "word": "equanimity",
+    "meaning": "calmness and composure, especially in a difficult situation."
+  },
+  {
+    "i": 732,
+    "group": 26,
+    "word": "gullible",
+    "meaning": "easily persuaded to believe something; credulous."
+  },
+  {
+    "i": 733,
+    "group": 26,
+    "word": "figurative",
+    "meaning": "1. departing from a literal use of words; metaphorical. 2. (of an artist or work of art) representing forms that are recognizably derived from life."
+  },
+  {
+    "i": 734,
+    "group": 26,
+    "word": "insolent",
+    "meaning": "showing a rude and arrogant lack of respect."
+  },
+  {
+    "i": 735,
+    "group": 26,
+    "word": "supplant",
+    "meaning": "supersede and replace."
+  },
+  {
+    "i": 736,
+    "group": 27,
+    "word": "bombastic",
+    "meaning": "high-sounding but with little meaning; inflated."
+  },
+  {
+    "i": 737,
+    "group": 27,
+    "word": "barren",
+    "meaning": "1. (of land) too poor to produce much or any vegetation. 2. (of a place or building) bleak and lifeless."
+  },
+  {
+    "i": 738,
+    "group": 27,
+    "word": "swindle",
+    "meaning": "use deception to deprive (someone) of money or possessions."
+  },
+  {
+    "i": 739,
+    "group": 27,
+    "word": "chary",
+    "meaning": "cautiously or suspiciously reluctant to do something."
+  },
+  {
+    "i": 740,
+    "group": 27,
+    "word": "lambaste",
+    "meaning": "criticize (someone or something) harshly."
+  },
+  {
+    "i": 741,
+    "group": 27,
+    "word": "philistine(adj.)",
+    "meaning": "a person who is hostile or indifferent to culture and the arts."
+  },
+  {
+    "i": 742,
+    "group": 27,
+    "word": "wheedle",
+    "meaning": "use flattery or coaxing in order to persuade someone to do something or give one something."
+  },
+  {
+    "i": 743,
+    "group": 27,
+    "word": "repugnant",
+    "meaning": "1. extremely distasteful; unacceptable. 2. in conflict or incompatible with."
+  },
+  {
+    "i": 744,
+    "group": 27,
+    "word": "undercut",
+    "meaning": "1.offer goods or services at a lower price than (a competitor).. 2.cut or wear away the part below or under (something, especially a cliff). 3.weaken; undermine."
+  },
+  {
+    "i": 745,
+    "group": 27,
+    "word": "relegate",
+    "meaning": "assign an inferior rank or position to."
+  },
+  {
+    "i": 746,
+    "group": 27,
+    "word": "sentimental",
+    "meaning": "of or prompted by feelings of tenderness, sadness, or nostalgia."
+  },
+  {
+    "i": 747,
+    "group": 27,
+    "word": "xenophobic",
+    "meaning": "having or showing a dislike of or prejudice against people from other countries."
+  },
+  {
+    "i": 748,
+    "group": 27,
+    "word": "euphemism",
+    "meaning": "a mild or indirect word or expression substituted for one considered to be too harsh or blunt when referring to something unpleasant or embarrassing./polite term"
+  },
+  {
+    "i": 749,
+    "group": 27,
+    "word": "dirge",
+    "meaning": "a lament for the dead, especially one forming part of a funeral rite."
+  },
+  {
+    "i": 750,
+    "group": 27,
+    "word": "miscreant",
+    "meaning": "a person who has done something wrong or unlawful."
+  },
+  {
+    "i": 751,
+    "group": 27,
+    "word": "squander",
+    "meaning": "1.waste (something, especially money or time) in a reckless and foolish manner. 2. allow (an opportunity) to pass or be lost."
+  },
+  {
+    "i": 752,
+    "group": 27,
+    "word": "turpitude",
+    "meaning": "depraved or wicked behaviour or character."
+  },
+  {
+    "i": 753,
+    "group": 27,
+    "word": "imperturbable",
+    "meaning": "unable to be upset or excited; calm."
+  },
+  {
+    "i": 754,
+    "group": 27,
+    "word": "implacable",
+    "meaning": "unable to be appeased or placated."
+  },
+  {
+    "i": 755,
+    "group": 27,
+    "word": "cajole",
+    "meaning": "persuade (someone) to do something by sustained coaxing or flattery."
+  },
+  {
+    "i": 756,
+    "group": 27,
+    "word": "peccadillo",
+    "meaning": "a relatively minor fault or sin."
+  },
+  {
+    "i": 757,
+    "group": 27,
+    "word": "excoriate",
+    "meaning": "1. criticize (someone) severely. 2. damage or remove part of the surface of (the skin)."
+  },
+  {
+    "i": 758,
+    "group": 27,
+    "word": "haughty",
+    "meaning": "arrogantly superior and disdainful."
+  },
+  {
+    "i": 759,
+    "group": 27,
+    "word": "heady",
+    "meaning": "1. having a strong or exhilarating effect. 2. (of alcoholic drink) potent; intoxicating."
+  },
+  {
+    "i": 760,
+    "group": 27,
+    "word": "antagonistic",
+    "meaning": "Showing or feeling active opposition or hostility."
+  },
+  {
+    "i": 761,
+    "group": 27,
+    "word": "crank",
+    "meaning": "(Informal) a person with strange or eccentric ideas; an ill-tempered person."
+  },
+  {
+    "i": 762,
+    "group": 27,
+    "word": "tangible",
+    "meaning": "perceptible by touch./clear and definite; real."
+  },
+  {
+    "i": 763,
+    "group": 27,
+    "word": "exigent",
+    "meaning": "pressing; demanding."
+  },
+  {
+    "i": 764,
+    "group": 28,
+    "word": "hysterical",
+    "meaning": "1. Affected by or deriving from wild uncontrollable emotion. 2. (informal) Extremely funny."
+  },
+  {
+    "i": 765,
+    "group": 28,
+    "word": "abeyance",
+    "meaning": "A state of temporary disuse or suspension."
+  },
+  {
+    "i": 766,
+    "group": 28,
+    "word": "quandary",
+    "meaning": "A state of perplexity or uncertainty over what to do in a difficult situation."
+  },
+  {
+    "i": 767,
+    "group": 28,
+    "word": "ravage",
+    "meaning": "Cause severe and extensive damage to."
+  },
+  {
+    "i": 768,
+    "group": 28,
+    "word": "endemic",
+    "meaning": "(Of a disease or condition) regularly found among particular people or in a certain area."
+  },
+  {
+    "i": 769,
+    "group": 28,
+    "word": "redoubtable",
+    "meaning": "(Of a person) formidable, especially as an opponent."
+  },
+  {
+    "i": 770,
+    "group": 28,
+    "word": "enmity",
+    "meaning": "The state or feeling of being actively opposed or hostile to someone or something."
+  },
+  {
+    "i": 771,
+    "group": 28,
+    "word": "sophistry",
+    "meaning": "The use of clever but false arguments, especially with the intention of deceiving."
+  },
+  {
+    "i": 772,
+    "group": 28,
+    "word": "disdain",
+    "meaning": "The feeling that someone or something is unworthy of one's consideration or respect; contempt."
+  },
+  {
+    "i": 773,
+    "group": 28,
+    "word": "coy",
+    "meaning": "Making a pretense of shyness or modesty that is intended to be alluring but is often regarded as irritating."
+  },
+  {
+    "i": 774,
+    "group": 28,
+    "word": "substantiate",
+    "meaning": "Provide evidence to support or prove the truth of."
+  },
+  {
+    "i": 775,
+    "group": 28,
+    "word": "penchant",
+    "meaning": "A strong or habitual liking for something; a tendency to do something."
+  },
+  {
+    "i": 776,
+    "group": 28,
+    "word": "quash",
+    "meaning": "Reject or void, especially by legal procedure; suppress or subdue forcefully."
+  },
+  {
+    "i": 777,
+    "group": 28,
+    "word": "disperse",
+    "meaning": "Distribute or spread over a wide area; scatter."
+  },
+  {
+    "i": 778,
+    "group": 28,
+    "word": "agitate",
+    "meaning": "Make (someone) troubled or nervous; campaign to arouse public concern about an issue."
+  },
+  {
+    "i": 779,
+    "group": 28,
+    "word": "gauche",
+    "meaning": "Lacking ease or grace; unsophisticated and socially awkward."
+  },
+  {
+    "i": 780,
+    "group": 28,
+    "word": "august",
+    "meaning": "Respected and impressive; venerable."
+  },
+  {
+    "i": 781,
+    "group": 28,
+    "word": "shrill",
+    "meaning": "(Of a voice or sound) high-pitched and piercing."
+  },
+  {
+    "i": 782,
+    "group": 28,
+    "word": "abstract",
+    "meaning": "Existing in thought or as an idea but not having a physical or concrete existence."
+  },
+  {
+    "i": 783,
+    "group": 28,
+    "word": "deprecate",
+    "meaning": "Express disapproval of."
+  },
+  {
+    "i": 784,
+    "group": 28,
+    "word": "quibble",
+    "meaning": "A slight objection or criticism concerning a trivial matter."
+  },
+  {
+    "i": 785,
+    "group": 28,
+    "word": "impudent",
+    "meaning": "Not showing due respect for another person; impertinent."
+  },
+  {
+    "i": 786,
+    "group": 28,
+    "word": "retiring",
+    "meaning": "Shy and fond of seclusion; avoiding the company of others."
+  },
+  {
+    "i": 787,
+    "group": 28,
+    "word": "affront",
+    "meaning": "An action or remark that causes outrage or offense."
+  },
+  {
+    "i": 788,
+    "group": 28,
+    "word": "recant",
+    "meaning": "Say that one no longer holds a belief or opinion that one previously held; retract."
+  },
+  {
+    "i": 789,
+    "group": 28,
+    "word": "burnish",
+    "meaning": "Polish (something, especially metal) by rubbing."
+  },
+  {
+    "i": 790,
+    "group": 28,
+    "word": "quarantine",
+    "meaning": "A state of isolation imposed to prevent the spread of disease."
+  },
+  {
+    "i": 791,
+    "group": 28,
+    "word": "inchoate",
+    "meaning": "Just begun and so not fully formed or developed; rudimentary."
+  },
+  {
+    "i": 792,
+    "group": 28,
+    "word": "wily",
+    "meaning": "Skilled at gaining an advantage, especially deceitfully; crafty."
+  },
+  {
+    "i": 793,
+    "group": 28,
+    "word": "distend",
+    "meaning": "Swell or cause to swell by pressure from inside."
+  },
+  {
+    "i": 794,
+    "group": 29,
+    "word": "propitious",
+    "meaning": "Giving or indicating a good chance of success; favorable."
+  },
+  {
+    "i": 795,
+    "group": 29,
+    "word": "prurient",
+    "meaning": "Having or encouraging excessive interest in sexual matters."
+  },
+  {
+    "i": 796,
+    "group": 29,
+    "word": "depose",
+    "meaning": "Remove from office suddenly and forcefully."
+  },
+  {
+    "i": 797,
+    "group": 29,
+    "word": "commiserate",
+    "meaning": "Express sympathy or pity."
+  },
+  {
+    "i": 798,
+    "group": 29,
+    "word": "ominous",
+    "meaning": "Giving the impression that something bad is going to happen; threatening."
+  },
+  {
+    "i": 799,
+    "group": 29,
+    "word": "bawdy",
+    "meaning": "Dealing with sexual matters in a comical way; humorously indecent."
+  },
+  {
+    "i": 800,
+    "group": 29,
+    "word": "apogee",
+    "meaning": "The highest point in the development of something; a climax."
+  },
+  {
+    "i": 801,
+    "group": 29,
+    "word": "zenith",
+    "meaning": "The time at which something is most powerful or successful."
+  },
+  {
+    "i": 802,
+    "group": 29,
+    "word": "detente",
+    "meaning": "The easing of hostility or strained relations, especially between countries."
+  },
+  {
+    "i": 803,
+    "group": 29,
+    "word": "croon",
+    "meaning": "Sing in a soft, low, sentimental voice."
+  },
+  {
+    "i": 804,
+    "group": 29,
+    "word": "ennui",
+    "meaning": "A feeling of listlessness and dissatisfaction arising from lack of occupation or excitement; boredom."
+  },
+  {
+    "i": 805,
+    "group": 29,
+    "word": "fulcrum",
+    "meaning": "The central point around which something revolves or depends; the point on which a lever pivots."
+  },
+  {
+    "i": 806,
+    "group": 29,
+    "word": "outlandish",
+    "meaning": "Looking or sounding bizarre or unfamiliar, typically in a strange or extreme way."
+  },
+  {
+    "i": 807,
+    "group": 29,
+    "word": "aspersion",
+    "meaning": "An attack on the reputation or integrity of someone or something."
+  },
+  {
+    "i": 808,
+    "group": 29,
+    "word": "collude",
+    "meaning": "Come to a secret understanding for a harmful purpose; conspire."
+  },
+  {
+    "i": 809,
+    "group": 29,
+    "word": "expatiate",
+    "meaning": "Speak or write in a detailed manner."
+  },
+  {
+    "i": 810,
+    "group": 29,
+    "word": "abscond",
+    "meaning": "Leave hurriedly and secretly, typically to avoid detection or arrest."
+  },
+  {
+    "i": 811,
+    "group": 29,
+    "word": "nadir",
+    "meaning": "The lowest or most unsuccessful point in a situation."
+  },
+  {
+    "i": 812,
+    "group": 29,
+    "word": "conviction",
+    "meaning": "A firmly held belief or opinion."
+  },
+  {
+    "i": 813,
+    "group": 29,
+    "word": "jocund",
+    "meaning": "Cheerful and light-hearted."
+  },
+  {
+    "i": 814,
+    "group": 29,
+    "word": "imbroglio",
+    "meaning": "An extremely confused, complicated, or embarrassing situation."
+  },
+  {
+    "i": 815,
+    "group": 29,
+    "word": "dowdy",
+    "meaning": "(Of a person or clothes) unfashionable and dull in appearance."
+  },
+  {
+    "i": 816,
+    "group": 29,
+    "word": "conflagration",
+    "meaning": "An extensive fire that destroys a great deal of land or property."
+  },
+  {
+    "i": 817,
+    "group": 29,
+    "word": "fraught",
+    "meaning": "(Of a situation) filled with or likely to result in something undesirable; anxious or stressed."
+  },
+  {
+    "i": 818,
+    "group": 29,
+    "word": "languish",
+    "meaning": "Lose or lack vitality; suffer from being forced to remain in an unpleasant place or situation."
+  },
+  {
+    "i": 819,
+    "group": 29,
+    "word": "sadistic",
+    "meaning": "Deriving pleasure, especially sexual gratification, from inflicting pain, suffering, or humiliation on others."
+  },
+  {
+    "i": 820,
+    "group": 29,
+    "word": "chagrin",
+    "meaning": "Annoyance or distress at having failed or been humiliated."
+  },
+  {
+    "i": 821,
+    "group": 29,
+    "word": "nimble",
+    "meaning": "Quick and light in movement or action; agile."
+  },
+  {
+    "i": 822,
+    "group": 29,
+    "word": "echelon",
+    "meaning": "A level or rank in an organization, profession, or society."
+  },
+  {
+    "i": 823,
+    "group": 29,
+    "word": "contretemps",
+    "meaning": "A minor dispute or disagreement; an embarrassing mishap."
+  },
+  {
+    "i": 824,
+    "group": 30,
+    "word": "slovenly",
+    "meaning": "(Of a person or their work) untidy and careless."
+  },
+  {
+    "i": 825,
+    "group": 30,
+    "word": "temerity",
+    "meaning": "Excessive confidence or boldness; audacity."
+  },
+  {
+    "i": 826,
+    "group": 30,
+    "word": "fallow",
+    "meaning": "(Of farmland) plowed and harrowed but left unseeded for a period; (figurative) dormant, not in use."
+  },
+  {
+    "i": 827,
+    "group": 30,
+    "word": "extemporize",
+    "meaning": "Speak or perform without preparation."
+  },
+  {
+    "i": 828,
+    "group": 30,
+    "word": "factious",
+    "meaning": "Relating to or characteristic of an unruly faction; causing dissension."
+  },
+  {
+    "i": 829,
+    "group": 30,
+    "word": "odious",
+    "meaning": "Extremely unpleasant; repulsive."
+  },
+  {
+    "i": 830,
+    "group": 30,
+    "word": "tenuous",
+    "meaning": "Very weak or slight; insubstantial."
+  },
+  {
+    "i": 831,
+    "group": 30,
+    "word": "cogitate",
+    "meaning": "Think deeply about something."
+  },
+  {
+    "i": 832,
+    "group": 30,
+    "word": "spurn",
+    "meaning": "Reject with disdain or contempt."
+  },
+  {
+    "i": 833,
+    "group": 30,
+    "word": "deportment",
+    "meaning": "A person's manner of standing and moving; behavior or conduct."
+  },
+  {
+    "i": 834,
+    "group": 30,
+    "word": "obdurate",
+    "meaning": "Stubbornly refusing to change one's opinion or course of action."
+  },
+  {
+    "i": 835,
+    "group": 30,
+    "word": "nominal",
+    "meaning": "(Of a role or status) existing in name only; (of a sum of money) very small."
+  },
+  {
+    "i": 836,
+    "group": 30,
+    "word": "callow",
+    "meaning": "(Of a young person) inexperienced and immature."
+  },
+  {
+    "i": 837,
+    "group": 30,
+    "word": "precocious",
+    "meaning": "(Of a child) having developed certain abilities or proclivities earlier than is usual."
+  },
+  {
+    "i": 838,
+    "group": 30,
+    "word": "gratuitous",
+    "meaning": "Uncalled for; lacking good reason; unwarranted."
+  },
+  {
+    "i": 839,
+    "group": 30,
+    "word": "plucky",
+    "meaning": "Having or showing determined courage in the face of difficulties."
+  },
+  {
+    "i": 840,
+    "group": 30,
+    "word": "flagrant",
+    "meaning": "(Of an act considered wrong or bad) conspicuously or obviously offensive."
+  },
+  {
+    "i": 841,
+    "group": 30,
+    "word": "abide",
+    "meaning": "Accept or act in accordance with (a rule, decision, or recommendation); (archaic) remain, continue."
+  },
+  {
+    "i": 842,
+    "group": 30,
+    "word": "indecorous",
+    "meaning": "Not in keeping with good taste and propriety; improper."
+  },
+  {
+    "i": 843,
+    "group": 30,
+    "word": "grovel",
+    "meaning": "Act in a servile manner in order to gain someone's forgiveness or favor."
+  },
+  {
+    "i": 844,
+    "group": 30,
+    "word": "remuneration",
+    "meaning": "Money paid for work or a service; payment."
+  },
+  {
+    "i": 845,
+    "group": 30,
+    "word": "verve",
+    "meaning": "Energy and enthusiasm in the expression of ideas, especially in artistic performance."
+  },
+  {
+    "i": 846,
+    "group": 30,
+    "word": "soliloquy",
+    "meaning": "An act of speaking one's thoughts aloud when by oneself or regardless of hearers."
+  },
+  {
+    "i": 847,
+    "group": 30,
+    "word": "feint",
+    "meaning": "A deceptive or pretended blow, attack, or movement, especially in boxing or fencing."
+  },
+  {
+    "i": 848,
+    "group": 30,
+    "word": "bravado",
+    "meaning": "A bold manner or a show of boldness intended to impress or intimidate."
+  },
+  {
+    "i": 849,
+    "group": 30,
+    "word": "intrigue",
+    "meaning": "Arouse curiosity or interest; (as a noun) the secret planning of something illicit or detrimental."
+  },
+  {
+    "i": 850,
+    "group": 30,
+    "word": "stolid",
+    "meaning": "(Of a person) calm, dependable, and showing little emotion or animation."
+  },
+  {
+    "i": 851,
+    "group": 30,
+    "word": "obstreperous",
+    "meaning": "Noisy and difficult to control; unruly."
+  },
+  {
+    "i": 852,
+    "group": 30,
+    "word": "aberrant",
+    "meaning": "Departing from an accepted standard."
+  },
+  {
+    "i": 853,
+    "group": 30,
+    "word": "capitulate",
+    "meaning": "Cease to resist an opponent or an unwelcome demand; surrender."
+  },
+  {
+    "i": 854,
+    "group": 1,
+    "word": "cerebral",
+    "meaning": "1.of the cerebrum of the brain. 2. intellectual rather than emotional or physical."
+  },
+  {
+    "i": 855,
+    "group": 1,
+    "word": "misnomer",
+    "meaning": "a wrong or inaccurate name or designation."
+  },
+  {
+    "i": 856,
+    "group": 2,
+    "word": "aggrandize",
+    "meaning": "increase the power, status, or wealth of."
+  },
+  {
+    "i": 857,
+    "group": 2,
+    "word": "anachronistic",
+    "meaning": "belonging to a period other than that being portrayed."
+  },
+  {
+    "i": 858,
+    "group": 2,
+    "word": "covet",
+    "meaning": "yearn to possess (something, especially something belonging to another)."
+  },
+  {
+    "i": 859,
+    "group": 2,
+    "word": "desiccate",
+    "meaning": "remove the moisture from (something); cause to become completely dry."
+  },
+  {
+    "i": 860,
+    "group": 3,
+    "word": "canonize",
+    "meaning": "1. place in or regard as belonging to a canon of literary or artistic works. 2. (in the Roman Catholic Church) officially declare (a dead person) to be a saint."
+  },
+  {
+    "i": 861,
+    "group": 3,
+    "word": "censure",
+    "meaning": "express severe disapproval of (someone or something), especially in a formal statement."
+  },
+  {
+    "i": 862,
+    "group": 3,
+    "word": "polarize",
+    "meaning": "divide or cause to divide into two sharply contrasting groups or sets of opinions or beliefs."
+  },
+  {
+    "i": 863,
+    "group": 4,
+    "word": "paradigmatic",
+    "meaning": "1. serving as a typical example of something. 2. of or denoting the relationship between a set of linguistic items that form mutually exclusive choices in particular syntactic roles."
+  },
+  {
+    "i": 864,
+    "group": 5,
+    "word": "clangor",
+    "meaning": "a continuous loud banging or ringing sound."
+  },
+  {
+    "i": 865,
+    "group": 5,
+    "word": "estranged",
+    "meaning": "(of a person) no longer close or affectionate to someone; alienated."
+  },
+  {
+    "i": 866,
+    "group": 5,
+    "word": "invasive",
+    "meaning": "tending to spread very quickly and undesirably or harmfully."
+  },
+  {
+    "i": 867,
+    "group": 5,
+    "word": "marginalize",
+    "meaning": "treat (a person, group, or concept) as insignificant or peripheral."
+  },
+  {
+    "i": 868,
+    "group": 5,
+    "word": "remedial",
+    "meaning": "giving or intended as a remedy or cure."
+  },
+  {
+    "i": 869,
+    "group": 6,
+    "word": "chauvinistic",
+    "meaning": "feeling or displaying aggressive or exaggerated patriotism."
+  },
+  {
+    "i": 870,
+    "group": 6,
+    "word": "underscore",
+    "meaning": "emphasize."
+  },
+  {
+    "i": 871,
+    "group": 7,
+    "word": "plastic",
+    "meaning": "1. not genuine; artificial or unnatural. 2. (of a substance or material) easily shaped or moulded."
+  },
+  {
+    "i": 872,
+    "group": 7,
+    "word": "tendentious",
+    "meaning": "expressing or intending to promote a particular cause or point of view, especially a controversial one."
+  },
+  {
+    "i": 873,
+    "group": 8,
+    "word": "nettlesome",
+    "meaning": "causing annoyance or difficulty."
+  },
+  {
+    "i": 874,
+    "group": 9,
+    "word": "comity",
+    "meaning": "1. an association of nations for their mutual benefit. 2. courtesy and considerate behaviour towards others."
+  },
+  {
+    "i": 875,
+    "group": 10,
+    "word": "befuddled",
+    "meaning": "cause to become unable to think clearly."
+  },
+  {
+    "i": 876,
+    "group": 10,
+    "word": "exculpate",
+    "meaning": "show or declare that (someone) is not guilty of wrongdoing."
+  },
+  {
+    "i": 877,
+    "group": 10,
+    "word": "stoic",
+    "meaning": "1. a person who can endure pain or hardship without showing their feelings or complaining. 2. a member of the ancient philosophical school of Stoicism."
+  },
+  {
+    "i": 878,
+    "group": 11,
+    "word": "mawkish",
+    "meaning": "sentimental in an exaggerated or false way."
+  },
+  {
+    "i": 879,
+    "group": 12,
+    "word": "distressed",
+    "meaning": "1. suffering from extreme anxiety, sorrow, or pain. 2. (of furniture or clothing) having simulated marks of age and wear."
+  },
+  {
+    "i": 880,
+    "group": 12,
+    "word": "encyclopedic",
+    "meaning": "comprehensive in terms of information."
+  },
+  {
+    "i": 881,
+    "group": 12,
+    "word": "fungible",
+    "meaning": "(of goods contracted for without an individual specimen being specified) replaceable by another identical item; mutually interchangeable."
+  },
+  {
+    "i": 882,
+    "group": 12,
+    "word": "verisimilitude",
+    "meaning": "the appearance of being true or real."
+  },
+  {
+    "i": 883,
+    "group": 12,
+    "word": "vitiate",
+    "meaning": "spoil or impair the quality or efficiency of."
+  },
+  {
+    "i": 884,
+    "group": 13,
+    "word": "byzantine",
+    "meaning": "(of a system or situation) excessively complicated, and typically involving a great deal of administrative detail."
+  },
+  {
+    "i": 885,
+    "group": 13,
+    "word": "numinous",
+    "meaning": "having a strong religious or spiritual quality; indicating or suggesting the presence of a divinity."
+  },
+  {
+    "i": 886,
+    "group": 14,
+    "word": "animus",
+    "meaning": "1. hostility or ill feeling. 2. motivation to do something."
+  },
+  {
+    "i": 887,
+    "group": 14,
+    "word": "elitist",
+    "meaning": "relating to or supporting the view that a society or system should be led by an elite."
+  },
+  {
+    "i": 888,
+    "group": 14,
+    "word": "polymath",
+    "meaning": "a person of wide knowledge or learning."
+  },
+  {
+    "i": 889,
+    "group": 15,
+    "word": "elated",
+    "meaning": "make (someone) ecstatically happy."
+  },
+  {
+    "i": 890,
+    "group": 15,
+    "word": "foreseeable",
+    "meaning": "able to be foreseen or predicted."
+  },
+  {
+    "i": 891,
+    "group": 15,
+    "word": "forsake",
+    "meaning": "abandon or leave./renounce or give up (something valued or pleasant)."
+  },
+  {
+    "i": 892,
+    "group": 15,
+    "word": "understated",
+    "meaning": "presented or expressed in a subtle and effective way."
+  },
+  {
+    "i": 893,
+    "group": 16,
+    "word": "curtail",
+    "meaning": "reduce in extent or quantity; impose a restriction on."
+  },
+  {
+    "i": 894,
+    "group": 16,
+    "word": "reconcile",
+    "meaning": "1. restore friendly relations between. 2. make (one account) consistent with another, especially by allowing for transactions begun but not yet completed."
+  },
+  {
+    "i": 895,
+    "group": 16,
+    "word": "synoptic",
+    "meaning": "taking or involving a comprehensive mental view."
+  },
+  {
+    "i": 896,
+    "group": 17,
+    "word": "pliant",
+    "meaning": "1. easily bent. 2. easily influenced or directed; yielding."
+  },
+  {
+    "i": 897,
+    "group": 18,
+    "word": "veritable",
+    "meaning": "used for emphasis, often to qualify a metaphor."
+  },
+  {
+    "i": 898,
+    "group": 19,
+    "word": "discomfit",
+    "meaning": "make (someone) feel uneasy or embarrassed."
+  },
+  {
+    "i": 899,
+    "group": 19,
+    "word": "recrudescent",
+    "meaning": "break out again; recur."
+  },
+  {
+    "i": 900,
+    "group": 20,
+    "word": "duplicitous",
+    "meaning": "deceitful."
+  },
+  {
+    "i": 901,
+    "group": 22,
+    "word": "stinting",
+    "meaning": "supply a very ungenerous or inadequate amount of (something)."
+  },
+  {
+    "i": 902,
+    "group": 24,
+    "word": "oblivious",
+    "meaning": "not aware of or concerned about what is happening around one."
+  },
+  {
+    "i": 903,
+    "group": 24,
+    "word": "ironclad",
+    "meaning": "impossible to contradict, weaken, or change."
+  },
+  {
+    "i": 904,
+    "group": 24,
+    "word": "intertwined",
+    "meaning": "twist or twine together./connect or link (two or more things) closely."
+  },
+  {
+    "i": 905,
+    "group": 24,
+    "word": "subsume",
+    "meaning": "include or absorb (something) in something else."
+  },
+  {
+    "i": 906,
+    "group": 24,
+    "word": "tangential",
+    "meaning": "1. diverging from a previous course or line; erratic. 2. hardly touching a matter; peripheral. 3. relating to or along a tangent."
+  },
+  {
+    "i": 907,
+    "group": 25,
+    "word": "rigor",
+    "meaning": "1. the quality of being extremely thorough and careful. 2. severity or strictness. 3. harsh and demanding conditions."
+  },
+  {
+    "i": 908,
+    "group": 25,
+    "word": "ploy",
+    "meaning": "a cunning plan or action designed to turn a situation to one's own advantage."
+  },
+  {
+    "i": 909,
+    "group": 26,
+    "word": "flustered",
+    "meaning": "make (someone) agitated or confused."
+  },
+  {
+    "i": 910,
+    "group": 26,
+    "word": "apprehension",
+    "meaning": "1. anxiety or fear that something bad or unpleasant will happen. 2. understanding; grasp. 3. the action of arresting someone."
+  },
+  {
+    "i": 911,
+    "group": 26,
+    "word": "conducive",
+    "meaning": "having the property of conducting something (especially heat or electricity)."
+  },
+  {
+    "i": 912,
+    "group": 27,
+    "word": "antagonize",
+    "meaning": "cause (someone) to become hostile."
+  },
+  {
+    "i": 913,
+    "group": 27,
+    "word": "curmudgeon",
+    "meaning": "a bad-tempered person, especially an old one."
+  },
+  {
+    "i": 914,
+    "group": 27,
+    "word": "estimable",
+    "meaning": "worthy of great respect."
+  },
+  {
+    "i": 915,
+    "group": 27,
+    "word": "unalloyed",
+    "meaning": "1. (of metal) not alloyed; pure. 2. (chiefly of emotions) complete and unreserved."
+  }
+]

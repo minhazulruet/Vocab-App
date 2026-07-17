@@ -48,6 +48,7 @@
     const wordCount = A.WORDS.length;
     const groupCount = A.GROUPS.length;
     const synCount = A.withSynonyms(A.WORDS).length;
+    const exCount = A.WORDS.filter((w) => w.example).length;
 
     view.innerHTML = `
       <section class="hero glass">
@@ -58,6 +59,7 @@
           <div class="stat"><b>${wordCount}</b><span>Words</span></div>
           <div class="stat"><b>${groupCount}</b><span>Groups</span></div>
           <div class="stat"><b>${synCount}</b><span>With synonyms</span></div>
+          <div class="stat"><b>${exCount}</b><span>With examples</span></div>
         </div>
       </section>
       <div class="grid" data-grid></div>`;
