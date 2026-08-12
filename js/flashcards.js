@@ -51,6 +51,25 @@
             c.example
           )}</p></div>`
         : "";
+      const hookParts = Array.isArray(c.hook)
+        ? c.hook.filter(Boolean)
+        : c.hook
+        ? [c.hook]
+        : [];
+      const hookBlock = hookParts.length
+        ? `<div class="flash-hook"><span class="lbl">Memory hook${
+            hookParts.length > 1 ? "s" : ""
+          }</span>${hookParts
+            .map(
+              (h, i) =>
+                `<p>${
+                  hookParts.length > 1
+                    ? `<span class="n">${i + 1}</span>`
+                    : ""
+                }${A.esc(h)}</p>`
+            )
+            .join("")}</div>`
+        : "";
 
       if (opts.front === "word") {
         return `
@@ -64,6 +83,7 @@
             <span class="flash-tag">Group ${c.group} &middot; ${A.esc(c.word)}</span>
             <span class="flash-side">Meaning</span>
             <div class="flash-meaning">${A.esc(c.meaning)}</div>
+            ${hookBlock}
             ${exampleBlock}
             ${synChips}
           </div>`;
@@ -80,18 +100,60 @@
           <span class="flash-tag">Group ${c.group}</span>
           <span class="flash-side">Word</span>
           <div class="flash-word">${A.esc(cards[idx].word)}</div>
+          ${hookBlock}
           ${exampleBlock}
           ${synChips}
         </div>`;
     }
 
+    function measureFaceHeight(face) {
+      // Faces are absolutely stretched; clone at natural height to measure real content.
+      const clone = face.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      clone.style.position = "absolute";
+      clone.style.left = "0";
+      clone.style.top = "0";
+      clone.style.right = "auto";
+      clone.style.bottom = "auto";
+      clone.style.inset = "auto";
+      clone.style.width = cardEl.clientWidth + "px";
+      clone.style.height = "auto";
+      clone.style.maxHeight = "none";
+      clone.style.minHeight = "0";
+      clone.style.visibility = "hidden";
+      clone.style.pointerEvents = "none";
+      clone.style.transform = "none";
+      clone.style.overflow = "visible";
+      cardEl.appendChild(clone);
+      const h = clone.offsetHeight;
+      clone.remove();
+      return h;
+    }
+
+    function syncCardHeight() {
+      const faces = cardEl.querySelectorAll(".flash-face");
+      let contentH = 0;
+      faces.forEach((face) => {
+        contentH = Math.max(contentH, measureFaceHeight(face));
+      });
+      // Compact default floor; grow only when content needs it.
+      const floor = 260;
+      // Keep the card on-screen under the session chrome + nav buttons.
+      const maxH = Math.max(floor, Math.floor(window.innerHeight * 0.58));
+      const height = Math.max(floor, Math.min(contentH, maxH));
+      cardEl.style.height = height + "px";
+      cardEl.style.minHeight = "0";
+    }
+
     function render() {
       flipped = false;
       cardEl.classList.remove("flipped");
+      cardEl.style.height = "";
       cardEl.innerHTML = faceMarkup();
       counter.textContent = `${idx + 1} / ${cards.length}`;
       bar.style.width = ((idx + 1) / cards.length) * 100 + "%";
       flipBtn.textContent = "Reveal";
+      requestAnimationFrame(syncCardHeight);
     }
 
     function flip() {
@@ -139,6 +201,15 @@
       }
     };
     document.addEventListener("keydown", onKey);
+
+    const onResize = () => {
+      if (!document.body.contains(view)) {
+        window.removeEventListener("resize", onResize);
+        return;
+      }
+      syncCardHeight();
+    };
+    window.addEventListener("resize", onResize);
 
     render();
     return view;
@@ -252,7 +323,7 @@
       route: "flashcards",
       eyebrow: "Section 01 · Learn",
       title: "Vocabulary Flashcards",
-      desc: "Pick a group and study at your own pace. Each card shows the word — flip it to reveal the meaning and synonyms.",
+      desc: "Pick a group and study at your own pace. Each card shows the word — flip it to reveal the meaning, a memory hook, example, and synonyms.",
       sessionTitle: "Flashcards",
       front: "word",
       withCount: false,

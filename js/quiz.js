@@ -94,6 +94,7 @@
         word: target.word,
         meaning: target.meaning,
         example: target.example || "",
+        hook: target.hook || "",
         numCorrect,
         options,
       });
@@ -322,6 +323,25 @@
               : `<div class="rmean">Answer word: <b>${A.esc(
                   d.q.word
                 )}</b></div>`
+          }
+          ${
+            (() => {
+              const parts = Array.isArray(d.q.hook)
+                ? d.q.hook.filter(Boolean)
+                : d.q.hook
+                ? [d.q.hook]
+                : [];
+              if (!parts.length) return "";
+              return `<div class="rmean" style="opacity:0.95"><b>Memory hook${
+                parts.length > 1 ? "s" : ""
+              }:</b> ${parts
+                .map((h, i) =>
+                  parts.length > 1
+                    ? `(${i + 1}) ${A.esc(h)}`
+                    : A.esc(h)
+                )
+                .join(" ")}</div>`;
+            })()
           }
           ${
             d.q.example

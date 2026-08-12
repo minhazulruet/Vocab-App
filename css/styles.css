@@ -222,26 +222,44 @@ select option { background: #ffffff; color: var(--text); }
 .progress > i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-3)); transition: width 0.4s var(--ease); }
 .counter { font-variant-numeric: tabular-nums; color: var(--text-dim); font-size: 14px; font-weight: 600; }
 
-.flash-stage { perspective: 1600px; margin: 10px auto 24px; max-width: 720px; }
-.flashcard { position: relative; width: 100%; min-height: 420px; cursor: pointer; transform-style: preserve-3d; transition: transform 0.6s var(--ease); }
+.flash-stage { perspective: 1600px; margin: 10px auto 24px; max-width: 760px; }
+.flashcard { position: relative; width: 100%; min-height: 260px; height: auto; cursor: pointer; transform-style: preserve-3d; transition: transform 0.6s var(--ease); }
 .flashcard.flipped { transform: rotateY(180deg); }
 .flash-face {
   position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  border-radius: 26px; padding: 40px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  border-radius: 26px; padding: 44px 32px 28px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
   background: var(--glass); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur);
   border: 1px solid var(--glass-border); box-shadow: var(--shadow);
+  overflow-y: auto; overscroll-behavior: contain;
 }
-.flash-face.back { transform: rotateY(180deg); background: linear-gradient(160deg, rgba(124,156,255,0.14), rgba(176,124,255,0.10)); }
+.flash-face.back {
+  transform: rotateY(180deg);
+  background: linear-gradient(160deg, rgba(124,156,255,0.14), rgba(176,124,255,0.10));
+  justify-content: flex-start; padding-top: 48px; gap: 2px;
+}
 .flash-tag { position: absolute; top: 18px; left: 22px; font-size: 11.5px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-faint); }
 .flash-side { position: absolute; top: 18px; right: 22px; font-size: 11.5px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent-3); }
 .flash-word { font-family: "Fraunces", serif; font-weight: 600; font-size: clamp(34px, 6vw, 56px); line-height: 1.1; }
 .flash-hint { color: var(--text-faint); font-size: 13px; margin-top: 18px; }
-.flash-meaning { font-size: clamp(19px, 2.6vw, 23px); line-height: 1.5; max-width: 560px; color: var(--text); }
-.flash-example { margin-top: 18px; max-width: 560px; padding: 14px 18px; border-radius: 16px; background: rgba(91, 116, 255, 0.08); border: 1px solid rgba(91, 116, 255, 0.18); text-align: left; }
-.flash-example .lbl { display: block; color: var(--accent); font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; font-weight: 600; }
-.flash-example p { margin: 0; font-size: 15.5px; line-height: 1.55; color: var(--text-dim); font-style: italic; }
-.flash-syn { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 580px; }
-.flash-syn span { background: var(--glass-strong); border: 1px solid var(--glass-border); padding: 6px 13px; border-radius: 999px; font-size: 14px; color: var(--text-dim); }
+.flash-meaning { font-size: clamp(18px, 2.4vw, 22px); line-height: 1.45; max-width: 600px; color: var(--text); flex: none; }
+.flash-hook {
+  margin-top: 14px; max-width: 600px; width: 100%; padding: 12px 16px; border-radius: 14px;
+  background: rgba(232, 168, 56, 0.10); border: 1px solid rgba(232, 168, 56, 0.28); text-align: left;
+}
+.flash-hook .lbl { display: block; color: #c4841a; font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 5px; font-weight: 600; }
+.flash-hook p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text); }
+.flash-hook p + p { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(232, 168, 56, 0.18); }
+.flash-hook .n {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 18px; height: 18px; margin-right: 8px; border-radius: 50%;
+  background: rgba(232, 168, 56, 0.22); color: #a56b12; font-size: 11px; font-weight: 700;
+  vertical-align: 1px;
+}
+.flash-example { margin-top: 12px; max-width: 600px; width: 100%; padding: 12px 16px; border-radius: 14px; background: rgba(91, 116, 255, 0.08); border: 1px solid rgba(91, 116, 255, 0.18); text-align: left; }
+.flash-example .lbl { display: block; color: var(--accent); font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 5px; font-weight: 600; }
+.flash-example p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--text-dim); font-style: italic; }
+.flash-syn { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; max-width: 620px; }
+.flash-syn span { background: var(--glass-strong); border: 1px solid var(--glass-border); padding: 5px 12px; border-radius: 999px; font-size: 13.5px; color: var(--text-dim); }
 .flash-syn .lbl { width: 100%; background: none; border: none; padding: 0; color: var(--text-faint); font-size: 11.5px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2px; }
 
 .flash-nav { display: flex; align-items: center; justify-content: center; gap: 16px; }
@@ -332,5 +350,7 @@ select option { background: #ffffff; color: var(--text); }
   .topbar { flex-wrap: wrap; }
   .topbar-meta { width: 100%; margin-left: 0; }
   .hero { padding: 26px 22px; }
-  .flash-face { padding: 30px 22px; }
+  .flashcard { min-height: 240px; }
+  .flash-face { padding: 40px 18px 22px; }
+  .flash-face.back { padding-top: 44px; }
 }

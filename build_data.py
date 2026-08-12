@@ -1,7 +1,10 @@
-"""Merge example sentences into js/data.js.
+"""Merge example sentences and memory hooks into js/data.js.
 
-Reads Resources/examples_*.json (word -> sentence maps), merges into the
-GregMat wordlist, and writes js/data.js with an `example` field on each word.
+Reads Resources/examples_*.json and Resources/hooks_*.json (word -> text maps),
+merges into the GregMat wordlist, and writes js/data.js with optional
+`example` and `hook` fields on each word.
+
+Hook values may be a string or a list of up to two strings.
 
 Usage:
   python build_data.py
@@ -10,6 +13,7 @@ import openpyxl, json, re, os, glob
 
 SRC = "Resources/GregMat_900_Wordlist_Combined.xlsx"
 EXAMPLES_GLOB = "Resources/examples_*.json"
+HOOKS_GLOB = "Resources/hooks_*.json"
 
 
 def clean(v):
@@ -24,33 +28,59 @@ def clean_syn(tok):
     return tok
 
 
-def load_examples():
-    """Merge all examples_*.json maps (later files override earlier on conflict)."""
-    examples = {}
-    paths = sorted(glob.glob(EXAMPLES_GLOB))
-    # Prefer the combined file last if present
-    paths = [p for p in paths if not p.endswith("examples_all.json")] + [
-        p for p in paths if p.endswith("examples_all.json")
+def normalize_hook(value):
+    """Accept a string or a list of 1–2 strings; return cleaned list or None."""
+    if isinstance(value, str):
+        text = clean(value)
+        return [text] if text else None
+    if isinstance(value, list):
+        parts = []
+        for item in value:
+            if isinstance(item, str) and item.strip():
+                parts.append(clean(item))
+            if len(parts) >= 2:
+                break
+        return parts or None
+    return None
+
+
+def load_word_map(pattern, combined_suffix, label, allow_list=False):
+    """Merge all matching JSON maps (later files override earlier on conflict)."""
+    merged = {}
+    paths = sorted(glob.glob(pattern))
+    paths = [p for p in paths if not p.endswith(combined_suffix)] + [
+        p for p in paths if p.endswith(combined_suffix)
     ]
     for path in paths:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         if not isinstance(data, dict):
-            raise SystemExit(f"{path} must be a JSON object of word->example")
+            raise SystemExit(f"{path} must be a JSON object of word->{label}")
         for k, v in data.items():
-            if isinstance(v, str) and v.strip():
-                examples[k.strip()] = clean(v)
-    return examples
+            if allow_list:
+                normalized = normalize_hook(v)
+                if normalized:
+                    merged[k.strip()] = normalized
+            elif isinstance(v, str) and v.strip():
+                merged[k.strip()] = clean(v)
+    return merged
+
+
+def lookup(store, store_ci, word):
+    return store.get(word) or store_ci.get(word.lower(), "")
 
 
 def main():
-    examples = load_examples()
-    # Also support case-insensitive lookup
+    examples = load_word_map(EXAMPLES_GLOB, "examples_all.json", "example")
     examples_ci = {k.lower(): v for k, v in examples.items()}
+    hooks = load_word_map(HOOKS_GLOB, "hooks_all.json", "hook", allow_list=True)
+    hooks_ci = {k.lower(): v for k, v in hooks.items()}
 
     wb = openpyxl.load_workbook(SRC)
     words = []
-    missing = []
+    missing_ex = []
+    missing_hook = []
+    dual_hooks = 0
     for sheet in ["Wordlist", "Extra Words"]:
         ws = wb[sheet]
         for r in list(ws.iter_rows(values_only=True))[1:]:
@@ -67,7 +97,8 @@ def main():
                     continue
                 seen.add(k)
                 out.append(x)
-            example = examples.get(w) or examples_ci.get(w.lower(), "")
+            example = lookup(examples, examples_ci, w)
+            hook_parts = lookup(hooks, hooks_ci, w)
             entry = {
                 "group": int(g),
                 "word": w,
@@ -77,7 +108,14 @@ def main():
             if example:
                 entry["example"] = example
             else:
-                missing.append(w)
+                missing_ex.append(w)
+            if hook_parts:
+                # Store a string for one hook, or a list for two.
+                entry["hook"] = hook_parts[0] if len(hook_parts) == 1 else hook_parts
+                if len(hook_parts) > 1:
+                    dual_hooks += 1
+            else:
+                missing_hook.append(w)
             words.append(entry)
 
     groups = sorted({x["group"] for x in words})
@@ -89,12 +127,17 @@ def main():
         f.write("window.VOCAB_WORDS = %s;\n" % json.dumps(words, ensure_ascii=False))
 
     with_ex = sum(1 for x in words if x.get("example"))
+    with_hook = sum(1 for x in words if x.get("hook"))
     print("wrote", len(words), "words across", len(groups), "groups")
     print("with synonyms:", sum(1 for x in words if x["synonyms"]))
     print("with examples:", with_ex)
-    if missing:
-        print("MISSING examples (%d):" % len(missing), ", ".join(missing[:40]),
-              ("..." if len(missing) > 40 else ""))
+    print("with hooks:", with_hook, "(dual:", dual_hooks, ")")
+    if missing_ex:
+        print("MISSING examples (%d):" % len(missing_ex), ", ".join(missing_ex[:40]),
+              ("..." if len(missing_ex) > 40 else ""))
+    if missing_hook:
+        print("MISSING hooks (%d):" % len(missing_hook), ", ".join(missing_hook[:40]),
+              ("..." if len(missing_hook) > 40 else ""))
 
 
 if __name__ == "__main__":
