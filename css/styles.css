@@ -264,6 +264,101 @@ select option { background: #ffffff; color: var(--text); }
 
 .flash-nav { display: flex; align-items: center; justify-content: center; gap: 16px; }
 
+/* Know / forgot recall */
+.recall-pill {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.3px;
+  background: #fff4d6; color: #8a6a10; border-radius: 999px; padding: 3px 9px;
+}
+.recall-actions {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  max-width: 760px; margin: 0 auto;
+}
+.recall-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  border: none; border-radius: 999px; padding: 14px 16px;
+  font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer;
+  transition: transform 0.2s var(--ease), filter 0.2s;
+}
+.recall-btn:hover { transform: translateY(-1px); filter: brightness(0.98); }
+.recall-btn:disabled { opacity: 0.55; cursor: default; transform: none; }
+.recall-btn.forgot { background: #fde8e8; color: #c53434; }
+.recall-btn.know { background: #d9f5e8; color: #0d8a5b; }
+.recall-btn kbd, .reveal-btn kbd {
+  font-family: inherit; font-size: 12px; font-weight: 700;
+  border-radius: 6px; padding: 2px 6px; line-height: 1.3;
+}
+.recall-btn.forgot kbd { background: #e5484d; color: #fff; }
+.recall-btn.know kbd { background: #12a774; color: #fff; }
+.reveal-btn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; max-width: 760px; margin: 12px auto 0;
+  border-radius: 999px; border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.62); color: var(--text-dim);
+  padding: 13px 18px; font-family: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer;
+}
+.reveal-btn kbd { background: #fff; color: var(--text-dim); border: 1px solid var(--glass-border-strong); }
+.recall-dots {
+  display: flex; flex-wrap: wrap; gap: 7px; justify-content: center;
+  max-width: 760px; margin: 16px auto 0; padding: 2px 4px;
+}
+.recall-dots.dense {
+  flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start;
+  padding-bottom: 8px; scrollbar-width: thin;
+}
+.recall-dot {
+  width: 11px; height: 11px; border-radius: 50%; padding: 0; flex: none;
+  border: 1.5px solid #c5cbe0; background: transparent; cursor: pointer;
+}
+.recall-dot.know { background: var(--good); border-color: var(--good); }
+.recall-dot.forgot { background: var(--bad); border-color: var(--bad); }
+.recall-dot.current { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--accent); }
+.recall-caption {
+  text-align: center; color: var(--text-faint); font-size: 12.5px; margin: 12px 0 0;
+}
+.recall-links { display: flex; justify-content: center; gap: 22px; margin-top: 8px; flex-wrap: wrap; }
+.recall-links button {
+  background: none; border: none; color: var(--text-dim); cursor: pointer;
+  font-family: inherit; font-size: 14px; padding: 6px 0;
+}
+.recall-links button:hover { color: var(--text); }
+.flashcard.mark-know .flash-face { box-shadow: 0 0 0 2px rgba(18, 167, 116, 0.7), var(--shadow); }
+.flashcard.mark-forgot .flash-face { box-shadow: 0 0 0 2px rgba(229, 72, 77, 0.7), var(--shadow); }
+.recall-badge {
+  position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 999px;
+}
+.recall-badge.know { background: var(--good-bg); color: #0b7a52; }
+.recall-badge.forgot { background: var(--bad-bg); color: #b52a2e; }
+
+.recall-summary { max-width: 520px; margin: 8px auto 0; text-align: center; padding: 8px 8px 12px; }
+.recall-summary h2 { font-family: "Fraunces", serif; font-weight: 600; font-size: 34px; margin: 6px 0 8px; }
+.recall-summary .lead { color: var(--text-dim); margin: 0 0 26px; font-size: 16.5px; }
+.recall-kicker {
+  font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text-faint); font-weight: 600;
+}
+.recall-meter { display: flex; gap: 18px; align-items: center; text-align: left; margin: 14px 0 26px; }
+.recall-ring {
+  --p: 0; width: 118px; height: 118px; border-radius: 50%; flex: none;
+  display: grid; place-items: center; position: relative;
+  background: conic-gradient(#3dcb96 calc(var(--p) * 1%), #f6d3c4 0);
+}
+.recall-ring::before { content: ""; position: absolute; inset: 11px; border-radius: 50%; background: #fff; }
+.recall-ring .val { position: relative; z-index: 1; font-family: "Fraunces", serif; font-weight: 700; font-size: 28px; }
+.recall-stats { flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.recall-stat {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 12px 14px; border-radius: 12px; font-weight: 600; font-size: 15px;
+}
+.recall-stat b { font-variant-numeric: tabular-nums; font-size: 18px; }
+.recall-stat.know { background: #e7f8ef; color: #0b7a52; }
+.recall-stat.forgot { background: #fdeee6; color: #9a5430; }
+.recall-summary .stack { display: flex; flex-direction: column; gap: 10px; }
+.recall-summary .stack .btn { width: 100%; }
+.recall-summary .btn.next {
+  background: #fff; color: var(--text);
+}
+
 .empty-note { text-align: center; color: var(--text-dim); padding: 40px; }
 
 /* ============ QUIZ ============ */
@@ -350,7 +445,10 @@ select option { background: #ffffff; color: var(--text); }
   .topbar { flex-wrap: wrap; }
   .topbar-meta { width: 100%; margin-left: 0; }
   .hero { padding: 26px 22px; }
-  .flashcard { min-height: 240px; }
+  .flashcard { min-height: 220px; }
   .flash-face { padding: 40px 18px 22px; }
   .flash-face.back { padding-top: 44px; }
+  .recall-actions { grid-template-columns: 1fr; }
+  .recall-meter { flex-direction: column; text-align: center; }
+  .recall-stats { width: 100%; }
 }

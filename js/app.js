@@ -11,7 +11,7 @@
       num: "01",
       icon: "🗂️",
       title: "Vocabulary Flashcards",
-      desc: "Choose any group and learn word-by-word. Flip each card to see the meaning and synonyms, with optional shuffle.",
+      desc: "Study a group card by card. Mark each word as known or forgotten, then review only the ones you missed before the next group.",
     },
     {
       route: "practice",
